@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TibiaMaps Archive — 514 Tibia maps, preserved</title>
+  <meta name="description" content="A free archive of 514 Tibia maps rescued from OTLand before they disappear: browse, preview and download every map, from 7.1 to 15.x." />
+  <meta property="og:title" content="TibiaMaps Archive" />
+  <meta property="og:description" content="514 Tibia maps preserved from OTLand, with previews and downloads." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23b45309'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff7ed' font-family='sans-serif' font-weight='bold'%3ET%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/app.css" />
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="bg-stone-950 text-stone-200 antialiased">
+  <header class="border-b border-stone-800 bg-stone-900/60">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-500">OTLand Maps Archive</p>
+          <h1 class="mt-1 text-3xl font-bold tracking-tight text-stone-50 sm:text-4xl">TibiaMaps Archive</h1>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-400">
+            Maps from the OTLand forums get lost — threads die, hosts vanish, attachments rot.
+            This archive preserves them: every map file downloaded, verified and stored in the open,
+            so the maps survive the forums that hosted them.
+          </p>
+        </div>
+        <div class="flex gap-6 text-center" id="stats">
+          <div><p class="text-2xl font-bold text-stone-50" data-stat="entries">—</p><p class="text-xs uppercase tracking-wide text-stone-500">maps</p></div>
+          <div><p class="text-2xl font-bold text-stone-50" data-stat="files">—</p><p class="text-xs uppercase tracking-wide text-stone-500">files</p></div>
+          <div><p class="text-2xl font-bold text-stone-50" data-stat="bytes">—</p><p class="text-xs uppercase tracking-wide text-stone-500">archived</p></div>
+          <div><p class="text-2xl font-bold text-stone-50" data-stat="previews">—</p><p class="text-xs uppercase tracking-wide text-stone-500">previews</p></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+    <div class="sticky top-0 z-20 -mx-4 bg-stone-950/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <label class="relative flex-1">
+          <span class="sr-only">Search maps</span>
+          <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" /></svg>
+          <input id="search" type="search" placeholder="Search title, author, tag…" autocomplete="off"
+            class="w-full rounded-lg border border-stone-700 bg-stone-900 py-2.5 pl-10 pr-4 text-sm text-stone-100 placeholder:text-stone-500 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500" />
+        </label>
+        <div class="flex gap-3">
+          <label class="sr-only" for="version">Filter by version</label>
+          <select id="version" class="rounded-lg border border-stone-700 bg-stone-900 px-3 py-2.5 text-sm text-stone-100 focus:border-amber-500 focus:outline-none">
+            <option value="">All versions</option>
+          </select>
+          <label class="sr-only" for="sort">Sort</label>
+          <select id="sort" class="rounded-lg border border-stone-700 bg-stone-900 px-3 py-2.5 text-sm text-stone-100 focus:border-amber-500 focus:outline-none">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="title">Title A–Z</option>
+            <option value="largest">Largest first</option>
+          </select>
+        </div>
+      </div>
+      <p id="count" class="mt-2 text-xs text-stone-500" aria-live="polite">Loading maps…</p>
+    </div>
+
+    <div id="grid" class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+    <div id="empty" class="hidden py-20 text-center">
+      <p class="text-lg font-semibold text-stone-300">No maps match that search.</p>
+      <p class="mt-1 text-sm text-stone-500">Try a different word, or clear the version filter.</p>
+      <button id="clear-filters" class="mt-4 rounded-lg bg-amber-600 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-500">Clear filters</button>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-800">
+    <div class="mx-auto max-w-7xl px-4 py-8 text-sm leading-relaxed text-stone-500 sm:px-6">
+      <p>
+        Maps only — no editors, servers or tools. Files are stored as downloaded from OTLand, in per-thread
+        folders, with a catalog and checksums. The original threads remain the authors' work; this archive
+        exists so the maps don't disappear when the links do.
+      </p>
+      <p class="mt-2">
+        Source &amp; downloads:
+        <a class="text-amber-400 underline underline-offset-2 hover:text-amber-300" href="https://github.com/MarketingPip/TibiaMaps">github.com/MarketingPip/TibiaMaps</a>
+        · Browse the repo's <a class="text-amber-400 underline underline-offset-2 hover:text-amber-300" href="https://github.com/MarketingPip/TibiaMaps/blob/main/CATALOG.md">CATALOG.md</a>
+        · Maps sourced from <a class="text-amber-400 underline underline-offset-2 hover:text-amber-300" href="https://otland.net/forums/maps.50/">otland.net/forums/maps.50</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Detail modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="absolute inset-0 bg-black/80"></div>
+    <div class="modal-scroll absolute inset-x-0 bottom-0 top-10 overflow-y-auto rounded-t-2xl bg-stone-900 shadow-2xl sm:inset-x-4 sm:top-8 lg:inset-x-10">
+      <div class="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-stone-800 bg-stone-900/95 px-5 py-4 backdrop-blur">
+        <div class="min-w-0">
+          <h2 id="modal-title" class="truncate text-lg font-bold text-stone-50"></h2>
+          <p id="modal-meta" class="mt-0.5 text-xs text-stone-400"></p>
+        </div>
+        <button id="modal-close" class="shrink-0 rounded-lg border border-stone-700 px-3 py-1.5 text-sm text-stone-300 hover:bg-stone-800" aria-label="Close">✕ Close</button>
+      </div>
+      <div class="grid gap-6 px-5 py-5 lg:grid-cols-5">
+        <div class="lg:col-span-3">
+          <div id="preview-stage" class="preview-stage relative h-[52vh] rounded-xl border border-stone-800 bg-stone-950 lg:h-[64vh]">
+            <img id="modal-img" alt="" class="absolute left-1/2 top-1/2 max-h-full max-w-full object-contain" draggable="false" />
+            <p id="modal-no-preview" class="hidden absolute inset-0 place-items-center text-sm text-stone-500">No preview image for this map yet.</p>
+          </div>
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <button id="zoom-out" class="rounded-lg border border-stone-700 px-3 py-1.5 text-sm hover:bg-stone-800" aria-label="Zoom out">−</button>
+            <button id="zoom-in" class="rounded-lg border border-stone-700 px-3 py-1.5 text-sm hover:bg-stone-800" aria-label="Zoom in">+</button>
+            <button id="zoom-reset" class="rounded-lg border border-stone-700 px-3 py-1.5 text-sm hover:bg-stone-800">Fit to screen</button>
+            <span class="text-xs text-stone-500">Scroll to zoom · drag to pan · previews are rendered from the real .otbm data</span>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <h3 class="text-xs font-semibold uppercase tracking-wide text-stone-500">About this map</h3>
+          <p id="modal-desc" class="mt-2 whitespace-pre-line text-sm leading-relaxed text-stone-300"></p>
+          <div id="modal-tags" class="mt-3 flex flex-wrap gap-1.5"></div>
+          <h3 class="mt-6 text-xs font-semibold uppercase tracking-wide text-stone-500">Files</h3>
+          <ul id="modal-files" class="mt-2 divide-y divide-stone-800 rounded-lg border border-stone-800"></ul>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <a id="modal-thread" target="_blank" rel="noopener" class="rounded-lg bg-amber-600 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-500">View original thread</a>
+            <a id="modal-folder" target="_blank" rel="noopener" class="rounded-lg border border-stone-700 px-4 py-2 text-sm text-stone-200 hover:bg-stone-800">Browse folder on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
