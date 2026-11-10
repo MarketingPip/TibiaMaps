@@ -1,0 +1,37 @@
+{
+  "id": "221752",
+  "title": "[8.60] 50 Random Generated Islands",
+  "url": "https://otland.net/threads/8-60-50-random-generated-islands.221752/",
+  "thread_url": "https://otland.net/threads/8-60-50-random-generated-islands.221752/",
+  "version": "8.60",
+  "author": "Crypton3",
+  "author_url": "https://otland.net/members/crypton3.80701/",
+  "description": "Hello! 50 Random Generated islands from terrain generator that I'm working on. They look similar, but every island has different shape Every map is 250x250 SQM. Auto border? If you want to borderize the map then you have to turn on RME, go to edit > border options and click \"borderize all\". About generator: I'm writing terrain generator in C++ that supports export to PNG, LUA, JSON and even OTBM. At the moment it generates only islands, but I'm planning to write presets for caves, mazes etc. You can expect more maps soon Some screenshots: (dead screenshots removed) Download links: Mega Attachments 50 Islands V2.rar 50 Islands V2.rar 334.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 463\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Mar 11, 2017 ~~ Vestia. pl ~~ ~ MoonOts v1, v2, v3 ~ ~ 50 random islands ~ ​",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Crypton3 · Sep 13, 2014 at 12:17\" data-lb-id=\"post-2129481\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello!<br/>\n50 Random Generated islands from terrain generator that I'm working on. They look similar, but every island has different shape <img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/> Every map is 250x250 SQM.<br/>\n<br/>\n<b>Auto border?</b><br/>\nIf you want to borderize the map then you have to turn on RME, go to edit &gt; border options and click \"borderize all\".<br/>\n<br/>\n<b>About generator:</b><br/>\nI'm writing terrain generator in C++ that supports export to PNG, LUA, JSON and even OTBM.<br/>\nAt the moment it generates only islands, but I'm planning to write presets for caves, mazes etc.<br/>\nYou can expect more maps soon <img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/><br/>\n<br/>\n<b>Some screenshots:</b><br/>\n(dead screenshots removed)<br/>\n<br/>\n<b>Download links:</b><br/>\n<a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fmega.co.nz%2F%23%21addVxBqS%21fU7MGQds80cf64h11sh034ryqZzsQh6zGuOVqo2fHnc&amp;hash=e5063b42e16cf641f8efcfe8896f5235\" href=\"https://mega.co.nz/#!addVxBqS!fU7MGQds80cf64h11sh034ryqZzsQh6zGuOVqo2fHnc\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mega</a></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29445\"></a>\n<a class=\"file-preview\" href=\"/attachments/50-islands-v2-rar.29445/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>50 Islands V2.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"50 Islands V2.rar\">50 Islands V2.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t334.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 463\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/8fda1b0176ef7b823f6489abb7100ca1\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Mar 11, 2017\" data-short=\"Mar '17\" data-time=\"16:25\" data-timestamp=\"1489267534\" datetime=\"2017-03-11T16:25:34-0500\" dir=\"auto\" title=\"Mar 11, 2017 at 16:25\">Mar 11, 2017</time>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><div style=\"text-align: center\"><span style=\"font-size: 15px\">~~ <a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fvestia.pl%2F&amp;hash=34249a6b502f1bff253614b8b09f20c7\" href=\"http://vestia.pl/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><span style=\"color: rgb(0, 0, 0)\">Vestia.</span><span style=\"color: rgb(255, 0, 0)\">pl</span></a> ~~</span><br/>\n<a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff464%2F8-6-moonots-v1-v2-v3-official-release-167056%2F&amp;hash=8f7072f9e51867c3859d5d510dff8a0f\" href=\"https://otland.net/f464/8-6-moonots-v1-v2-v3-official-release-167056/\"><b>~</b> <u><span style=\"color: #000000\">MoonOts v1, v2, v3</span></u> <b>~</b></a><br/>\n<a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Fthreads%2F8-60-50-random-generated-islands.221752%2F&amp;hash=eda43503984ff28e11ee536939a543b3\" href=\"https://otland.net/threads/8-60-50-random-generated-islands.221752/\">~ <u>50 random islands</u> ~</a>​</div></div>\n</aside>\n",
+  "tags": [
+    "8.6",
+    "attached"
+  ],
+  "created_at": "2014-09-13T12:17:10-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "221752-8-60-50-random-generated-islands",
+  "folder": "",
+  "files": [
+    {
+      "name": "50+Islands+V2.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.60/221752-8-60-50-random-generated-islands/assets/50+Islands+V2.rar",
+      "bytes": 342377,
+      "sha256": "d5f5a00d624b58f9551314c76a0f9c0c4468f75b6955aede445a54a7572f6986",
+      "source_url": "https://otland.net/attachments/50-islands-v2-rar.29445/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 342377,
+  "archived_at": "2026-11-10T02:21:49+00:00"
+}

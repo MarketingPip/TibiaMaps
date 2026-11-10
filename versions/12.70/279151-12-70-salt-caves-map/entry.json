@@ -1,0 +1,38 @@
+{
+  "id": "279151",
+  "title": "[12.70] Salt Caves Map",
+  "url": "https://otland.net/threads/12-70-salt-caves-map.279151/",
+  "thread_url": "https://otland.net/threads/12-70-salt-caves-map.279151/",
+  "version": "12.70",
+  "author": "mazarati",
+  "author_url": "https://otland.net/members/mazarati.229321/",
+  "description": "​ Attachments salt.otbm salt.otbm 91.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 162\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"mazarati · Dec 27, 2021 at 14:08\" data-lb-id=\"post-2681405\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><div style=\"text-align: center\"><script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/salt-png.64230/\" data-type=\"image\" style=\"\" title=\"salt.png\">\n<img alt=\"salt.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"569\" loading=\"lazy\" src=\"https://otland.net/attachments/salt-png.64230/\" title=\"salt.png\" width=\"1092\"/>\n</div><br/>\n<br/>​</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-64231\"></a>\n<a class=\"file-preview\" href=\"/attachments/salt-otbm.64231/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>salt.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"salt.otbm\">salt.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t91.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 162\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/6eda6680eaaaa167de545bd5b0230088\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "12.70",
+    "12x",
+    "map"
+  ],
+  "created_at": "2021-12-27T14:08:16-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "279151-12-70-salt-caves-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "salt.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/12.70/279151-12-70-salt-caves-map/assets/salt.otbm",
+      "bytes": 93950,
+      "sha256": "897a32bdf4f7f006f6cd960474fd2ed19bf6e8cd5d718b9335b5c7bd586af6e7",
+      "source_url": "https://otland.net/attachments/salt-otbm.64231/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 93950,
+  "archived_at": "2026-11-10T02:20:51+00:00"
+}

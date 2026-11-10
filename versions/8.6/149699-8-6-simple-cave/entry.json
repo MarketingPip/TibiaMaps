@@ -1,0 +1,37 @@
+{
+  "id": "149699",
+  "title": "[8.6] Simple Cave",
+  "url": "https://otland.net/threads/8-6-simple-cave.149699/",
+  "thread_url": "https://otland.net/threads/8-6-simple-cave.149699/",
+  "version": "8.6",
+  "author": "LilleSnakz",
+  "author_url": "https://otland.net/members/lillesnakz.133156/",
+  "description": "Here a simple cave you found it x1000 y1000 z12 Screenshot: This cave can be a event place , raid or hunting place Yours : snakzz Attachments Cave.rar Cave.rar 25.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 40\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 17, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"LilleSnakz · Jan 25, 2012 at 03:47\" data-lb-id=\"post-1439391\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Here a simple cave you found it x1000 y1000 z12<br/>\nScreenshot:<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<a class=\"js-lbImage\" href=\"https://otland.net/attachments/screenshot_2012-01-24-10-31-15-jpg.12068/\" target=\"_blank\"><img alt=\"screenshot_2012-01-24-10-31-15.jpg\" class=\"bbImage\" data-type=\"image\" height=\"77\" loading=\"lazy\" src=\"https://otland.net/data/attachments/6/6025-4be94e0b6e4a268e452d0dee17dd7dc7.jpg?hash=S-lOC25KJo\" srcset=\"\" style=\"\" title=\"screenshot_2012-01-24-10-31-15.jpg\" width=\"100\"/></a><br/>\nThis cave can be a event place , raid or hunting place<br/>\n<br/>\nYours : snakzz</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29079\"></a>\n<a class=\"file-preview\" href=\"/attachments/cave-rar.29079/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Cave.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Cave.rar\">Cave.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t25.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 40\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/30a4f23db8572d75d42cd8f075339e65\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 17, 2017\" data-short=\"Feb '17\" data-time=\"11:55\" data-timestamp=\"1487350545\" datetime=\"2017-02-17T11:55:45-0500\" dir=\"auto\" title=\"Feb 17, 2017 at 11:55\">Feb 17, 2017</time>\n</div>\n",
+  "tags": [
+    "8.6",
+    "attached"
+  ],
+  "created_at": "2012-01-25T03:47:35-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "149699-8-6-simple-cave",
+  "folder": "",
+  "files": [
+    {
+      "name": "Cave.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/149699-8-6-simple-cave/assets/Cave.rar",
+      "bytes": 26340,
+      "sha256": "ef7b45deaaa45416b8a5a60744030014438e8df47116604b0845c7514584c9cf",
+      "source_url": "https://otland.net/attachments/cave-rar.29079/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 26340,
+  "archived_at": "2026-11-10T02:22:22+00:00"
+}

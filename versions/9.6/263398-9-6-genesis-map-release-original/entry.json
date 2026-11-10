@@ -1,0 +1,34 @@
+{
+  "id": "263398",
+  "title": "[9.6] Genesis map release (original)",
+  "url": "https://otland.net/threads/9-6-genesis-map-release-original.263398/",
+  "thread_url": "https://otland.net/threads/9-6-genesis-map-release-original.263398/",
+  "version": "9.6",
+  "author": "Erick Lua",
+  "author_url": "https://otland.net/members/erick-lua.83664/",
+  "description": "Hello community, I'm releasing a map that I had fun developing. About the map: Size 8.6mbs Includes 3 towns Total number of houses: 67 480 spawns Most of the hunting grounds are low-mid level. I'm not sure if this is the right place to release the folder with NPCs/Actions/Monsters, since without them the following minigames won't work: - Rent a hunting ground: - Race (mario-kart) based I hope someone can give it a use. I'll be checking out this thread for a couple of days, hopefully I'll be able to answer any question. Attachments world.rar world.rar 2.1 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 154\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Erick Lua · Mar 8, 2019 at 12:10\" data-lb-id=\"post-2546321\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello community, I'm releasing a map that I had fun developing.<br/>\n<br/>\nAbout the map:<br/>\n<ul>\n<li data-xf-list-type=\"ul\">Size 8.6mbs</li>\n<li data-xf-list-type=\"ul\">Includes 3 towns</li>\n<li data-xf-list-type=\"ul\">Total number of houses: 67</li>\n<li data-xf-list-type=\"ul\">480 spawns</li>\n<li data-xf-list-type=\"ul\">Most of the hunting grounds are low-mid level.</li>\n</ul><br/>\nI'm not sure if this is the right place to release the folder with NPCs/Actions/Monsters, since without them the following minigames won't work:<br/>\n- Rent a hunting ground: <br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/2-png.35265/\" data-type=\"image\" style=\"\" title=\"35265\">\n<img alt=\"35265\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"782\" loading=\"lazy\" src=\"https://otland.net/attachments/2-png.35265/\" title=\"35265\" width=\"1584\"/>\n</div><br/>\n<br/>\n- Race (mario-kart) based<br/>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/3-png.35266/\" data-type=\"image\" style=\"\" title=\"35266\">\n<img alt=\"35266\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"813\" loading=\"lazy\" src=\"https://otland.net/attachments/3-png.35266/\" title=\"35266\" width=\"1472\"/>\n</div><br/>\n<br/>\nI hope someone can give it a use.<br/>\n<br/>\nI'll be checking out this thread for a couple of days, hopefully I'll be able to answer any question.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-35264\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-rar.35264/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.rar\">world.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t2.1 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 154\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/1bf21d8b54fbe2ac598c70a9ea4fceda\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2019-03-08T12:10:35-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "263398-9-6-genesis-map-release-original",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (4).rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/9.6/263398-9-6-genesis-map-release-original/assets/world (4).rar",
+      "bytes": 2202853,
+      "sha256": "e8620de4da76f2328634fde9b5b919e2fcf8aff24de8767521f03985026a6e94",
+      "source_url": "https://otland.net/attachments/world-rar.35264/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 2202853,
+  "archived_at": "2026-11-10T02:21:18+00:00"
+}

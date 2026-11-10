@@ -1,0 +1,37 @@
+{
+  "id": "154002",
+  "title": "8.60 Demon Oak",
+  "url": "https://otland.net/threads/8-60-demon-oak.154002/",
+  "thread_url": "https://otland.net/threads/8-60-demon-oak.154002/",
+  "version": "8.60",
+  "author": "Jompi",
+  "author_url": "https://otland.net/members/jompi.3585/",
+  "description": "Noticed a few people was requesting Demon Oak. It's only the \"tree area\" and the quest room. Nothing fancy. I just cut out the demon oak part from PoH (Some RL map I found on my PC) I do not know who mapped/tracked it though so I cannot credit someone. 1000, 1000, 7 -NOT MADE BY ME Attachments DOAK.rar DOAK.rar 25.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 121\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 14, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Jompi · Mar 16, 2012 at 09:33\" data-lb-id=\"post-1484562\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Noticed a few people was requesting Demon Oak. It's only the \"tree area\" and the quest room.<br/>\n<br/>\nNothing fancy. I just cut out the demon oak part from PoH (Some RL map I found on my PC)<br/>\nI do not know who mapped/tracked it though so I cannot credit someone.<br/>\n<br/>\n<b>1000, 1000, 7</b><br/>\n<br/>\n-NOT MADE BY ME<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<a class=\"js-lbImage\" href=\"https://otland.net/attachments/1-jpg.12982/\" target=\"_blank\"><img alt=\"1.JPG\" class=\"bbImage\" data-type=\"image\" height=\"66\" loading=\"lazy\" src=\"https://otland.net/data/attachments/6/6720-0f17dd39d57d65f5322ad47181f8e55f.jpg?hash=DxfdOdV9Zf\" srcset=\"\" style=\"\" title=\"1.JPG\" width=\"100\"/></a></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-28976\"></a>\n<a class=\"file-preview\" href=\"/attachments/doak-rar.28976/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>DOAK.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"DOAK.rar\">DOAK.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t25.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 121\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/3f6f7d761d6ae6940655fc289148bf45\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 14, 2017\" data-short=\"Feb '17\" data-time=\"15:15\" data-timestamp=\"1487103347\" datetime=\"2017-02-14T15:15:47-0500\" dir=\"auto\" title=\"Feb 14, 2017 at 15:15\">Feb 14, 2017</time>\n</div>\n",
+  "tags": [
+    "8.6",
+    "attached"
+  ],
+  "created_at": "2012-03-16T09:33:13-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "154002-8-60-demon-oak",
+  "folder": "",
+  "files": [
+    {
+      "name": "DOAK.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.60/154002-8-60-demon-oak/assets/DOAK.rar",
+      "bytes": 26564,
+      "sha256": "f516d653cf4ea435772136c4dfee105675f36703dd7d0c332272488443c77578",
+      "source_url": "https://otland.net/attachments/doak-rar.28976/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 26564,
+  "archived_at": "2026-11-10T02:21:53+00:00"
+}

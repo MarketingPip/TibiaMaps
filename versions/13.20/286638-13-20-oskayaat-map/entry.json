@@ -1,0 +1,47 @@
+{
+  "id": "286638",
+  "title": "[13.20] Oskayaat Map",
+  "url": "https://otland.net/threads/13-20-oskayaat-map.286638/",
+  "thread_url": "https://otland.net/threads/13-20-oskayaat-map.286638/",
+  "version": "13.20",
+  "author": "mazarati",
+  "author_url": "https://otland.net/members/mazarati.229321/",
+  "description": "Use in Canary 13.20 {x = 32998, y = 32951, z = 7} Attachments okayaat.otbm okayaat.otbm 571.6 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 266\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"mazarati · Oct 17, 2023 at 14:31\" data-lb-id=\"post-2735808\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><div style=\"text-align: center\">Use in Canary 13.20<br/>\n<br/>\n{x = 32998, y = 32951, z = 7}<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/1697567451521-png.79336/\" data-type=\"image\" style=\"\" title=\"1697567451521.png\">\n<img alt=\"1697567451521.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"577\" loading=\"lazy\" src=\"https://otland.net/attachments/1697567451521-png.79336/\" title=\"1697567451521.png\" width=\"1098\"/>\n</div></div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-79335\"></a>\n<a class=\"file-preview\" href=\"/attachments/okayaat-otbm.79335/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>okayaat.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"okayaat.otbm\">okayaat.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t571.6 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 266\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/59ab5c9ad5f27dcf2082651b50b402e2\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "canary"
+  ],
+  "created_at": "2023-10-17T14:31:08-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "286638-13-20-oskayaat-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "okayaat.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.20/286638-13-20-oskayaat-map/assets/okayaat.otbm",
+      "bytes": 585322,
+      "sha256": "08d7e86c5ae284f86d14559330bb1edb2d8cd7eadde2ecb07168280b9ffe96f0",
+      "source_url": "https://otland.net/attachments/okayaat-otbm.79335/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "okayaat (2).otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.20/286638-13-20-oskayaat-map/assets/okayaat (2).otbm",
+      "bytes": 585306,
+      "sha256": "169f7aba350a0958a1dfe8b8479c15e2c7fdb46e62e9dc9d52abf818e20a8586",
+      "source_url": "https://otland.net/attachments/okayaat-otbm.86279/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 1170628,
+  "archived_at": "2026-11-10T02:20:23+00:00"
+}

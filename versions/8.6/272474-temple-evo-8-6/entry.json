@@ -1,0 +1,34 @@
+{
+  "id": "272474",
+  "title": "Temple Evo 8.6",
+  "url": "https://otland.net/threads/temple-evo-8-6.272474/",
+  "thread_url": "https://otland.net/threads/temple-evo-8-6.272474/",
+  "version": "8.6",
+  "author": "Bitten",
+  "author_url": "https://otland.net/members/bitten.242710/",
+  "description": "here's a 8.6 evo temple i've made for my ot but i made a better one so i decided to post that here. it's not very nice but maybe it will be useful for someone Attachments Temple.otbm Temple.otbm 6.3 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 46\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Bitten · Aug 29, 2020 at 02:40\" data-lb-id=\"post-2624326\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">here's a 8.6 evo temple i've made for my ot but i made a better one so i decided to post that here.<br/>\nit's not very nice but maybe it will be useful for someone <img alt=\";)\" class=\"smilie smilie--emoji\" data-shortname=\";)\" data-smilie=\"2\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f609.png\" title=\"Wink    ;)\" width=\"64\"/><br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/eteata-png.49371/\" data-type=\"image\" style=\"\" title=\"eteata.png\">\n<img alt=\"eteata.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"654\" loading=\"lazy\" src=\"https://otland.net/attachments/eteata-png.49371/\" title=\"eteata.png\" width=\"912\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-49370\"></a>\n<a class=\"file-preview\" href=\"/attachments/temple-otbm.49370/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Temple.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Temple.otbm\">Temple.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t6.3 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 46\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/e225348fe2802103fc59dd17848d88ae\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2020-08-29T02:40:13-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "272474-temple-evo-8-6",
+  "folder": "",
+  "files": [
+    {
+      "name": "Temple.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/272474-temple-evo-8-6/assets/Temple.otbm",
+      "bytes": 6490,
+      "sha256": "2944311b75ad1b85cb14a5e1cc9bc8d21ccf1252139aa14ff960572c0e3c5e19",
+      "source_url": "https://otland.net/attachments/temple-otbm.49370/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 6490,
+  "archived_at": "2026-11-10T02:21:04+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "51832",
+  "title": "[8.5] Pits Of Inferno +scripts",
+  "url": "https://otland.net/threads/8-5-pits-of-inferno-scripts.51832/",
+  "thread_url": "https://otland.net/threads/8-5-pits-of-inferno-scripts.51832/",
+  "version": "8.5",
+  "author": "soul4soul",
+  "author_url": "https://otland.net/members/soul4soul.2327/",
+  "description": "full pits of inferno map with scripts and all. im sure ull find some errors and i know the scripts could be rewritten and shortened but this is the best i have for now. if you guys really need a picture let me know and ill post it i don't see it necessary everyone should know what POI looks like by now scripts and maps not by me Attachments poi8.5.7z poi8.5.7z 136.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 1,849\n\t\t\t\t\t· VirusTotal Xenobot Scripts by ​",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"soul4soul · Sep 29, 2009 at 18:14\" data-lb-id=\"post-521775\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">full pits of inferno map with scripts and all. im sure ull find some errors and i know the scripts could be rewritten and shortened but this is the best i have for now. <br/>\nif you guys really need a picture let me know and ill post it i don't see it necessary everyone should know what POI looks like by now<br/>\n<br/>\n<br/>\n<br/>\nscripts and maps not by me</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-2957\"></a>\n<a class=\"file-preview\" href=\"/attachments/poi8-5-7z.2957/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>poi8.5.7z</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"poi8.5.7z\">poi8.5.7z</span>\n<div class=\"file-meta\">\n\t\t\t\t\t136.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 1,849\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/f9c149d051c5d68143f901025efabd7d\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><div style=\"text-align: center\"><a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fforums.xenobot.net%2Fshowthread.php%3F6936-Soul4Soul-s-Scripts&amp;hash=fbf87836e2050ac1fea89f4103846061\" href=\"http://forums.xenobot.net/showthread.php?6936-Soul4Soul-s-Scripts\" rel=\"nofollow ugc noopener\" target=\"_blank\">Xenobot Scripts by<br/>\n<img class=\"bbImage\" data-url=\"http://i.imgur.com/CoeFh.png\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=http%3A%2F%2Fi.imgur.com%2FCoeFh.png&amp;hash=b772d625d09d6c835b255bf3f787abb4\" style=\"\" width=\"\"/></a>​</div></div>\n</aside>\n",
+  "tags": [
+    "8.5",
+    "attached"
+  ],
+  "created_at": "2009-09-29T18:14:43-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "tool",
+  "slug": "51832-8-5-pits-of-inferno-scripts",
+  "folder": "",
+  "files": [
+    {
+      "name": "poi8.5.7z",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.5/51832-8-5-pits-of-inferno-scripts/assets/poi8.5.7z",
+      "bytes": 139958,
+      "sha256": "944687e485990f9a41fbcc65372057b2066e7e8fc58d55f9c3ca802604ef7f46",
+      "source_url": "https://otland.net/attachments/poi8-5-7z.2957/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 139958,
+  "archived_at": "2026-11-10T02:22:27+00:00"
+}

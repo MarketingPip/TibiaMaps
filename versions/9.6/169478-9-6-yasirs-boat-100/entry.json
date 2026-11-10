@@ -1,0 +1,38 @@
+{
+  "id": "169478",
+  "title": "[9.6] Yasir's Boat 100%",
+  "url": "https://otland.net/threads/9-6-yasirs-boat-100.169478/",
+  "thread_url": "https://otland.net/threads/9-6-yasirs-boat-100.169478/",
+  "version": "9.6",
+  "author": "Wangsta",
+  "author_url": "https://otland.net/members/wangsta.147587/",
+  "description": "Thought some people might like this. The only change that I know of is different flags for different ports. Coordinates 1000, 1000, 7 Included Yasir.xml+Yasir.lua scripted by Darkhaos. Screenshot: (dead screenshots removed) Rep+ if I helped you. Attachments Yasir.7z Yasir.7z 4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 198\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Mar 12, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Wangsta · Oct 1, 2012 at 20:33\" data-lb-id=\"post-1639214\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Thought some people might like this.<br/>\n<br/>\nThe only change that I know of is different flags for different ports.<br/>\n<br/>\nCoordinates 1000, 1000, 7<br/>\n<br/>\nIncluded Yasir.xml+Yasir.lua scripted by Darkhaos.<br/>\n<br/>\nScreenshot:<br/>\n(dead screenshots removed)<br/>\n<br/>\nRep+ if I helped you.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-16245\"></a>\n<a class=\"file-preview\" href=\"/attachments/yasir-7z.16245/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Yasir.7z</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Yasir.7z\">Yasir.7z</span>\n<div class=\"file-meta\">\n\t\t\t\t\t4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 198\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/e5600c98dc626ffac9db904c6cb6c1bd\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Mar 12, 2017\" data-short=\"Mar '17\" data-time=\"18:34\" data-timestamp=\"1489358057\" datetime=\"2017-03-12T18:34:17-0400\" dir=\"auto\" title=\"Mar 12, 2017 at 18:34\">Mar 12, 2017</time>\n</div>\n",
+  "tags": [
+    "9.6",
+    "attached",
+    "needss"
+  ],
+  "created_at": "2012-10-01T20:33:44-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "169478-9-6-yasirs-boat-100",
+  "folder": "",
+  "files": [
+    {
+      "name": "Yasir.7z",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/9.6/169478-9-6-yasirs-boat-100/assets/Yasir.7z",
+      "bytes": 4143,
+      "sha256": "8cbddcda56614bf39fd6372af4a1a2253049f15909c41b6e1928d53d1b64696b",
+      "source_url": "https://otland.net/attachments/yasir-7z.16245/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 4143,
+  "archived_at": "2026-11-10T02:22:14+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "289576",
+  "title": "[10.98] Town area",
+  "url": "https://otland.net/threads/10-98-town-area.289576/",
+  "thread_url": "https://otland.net/threads/10-98-town-area.289576/",
+  "version": "10.98",
+  "author": "Zatjin",
+  "author_url": "https://otland.net/members/zatjin.143224/",
+  "description": "Hi! I bought a map from @BahamutxD but decided on going a different route with my server so I am not using this piece. All credits goes to Bahamut for this. The pictures do not do this map justice. I don't know how to take proper screenshots. Hopefully someone finds this piece useful! Thank you to Bahamut again. Attachments town.rar town.rar 84.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 205\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Zatjin · Jul 15, 2024 at 13:56\" data-lb-id=\"post-2757017\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hi!<br/>\n<br/>\nI bought a map from <a class=\"username\" data-user-id=\"45313\" data-username=\"@BahamutxD\" data-xf-init=\"member-tooltip\" href=\"https://otland.net/members/45313/\">@BahamutxD</a> but decided on going a different route with my server so I am not using this piece.<br/>\nAll credits goes to Bahamut for this.<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/town2-png.86053/\" data-type=\"image\" style=\"\" title=\"town2.png\">\n<img alt=\"town2.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"892\" loading=\"lazy\" src=\"https://otland.net/attachments/town2-png.86053/\" title=\"town2.png\" width=\"1301\"/>\n</div><div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/town-png.86052/\" data-type=\"image\" style=\"\" title=\"town.png\">\n<img alt=\"town.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"891\" loading=\"lazy\" src=\"https://otland.net/attachments/town-png.86052/\" title=\"town.png\" width=\"1851\"/>\n</div>The pictures do not do this map justice. I don't know how to take proper screenshots.<br/>\n<br/>\nHopefully someone finds this piece useful!<br/>\n<br/>\n<br/>\nThank you to Bahamut again.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-86051\"></a>\n<a class=\"file-preview\" href=\"/attachments/town-rar.86051/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>town.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"town.rar\">town.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t84.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 205\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/365d24e61a697fd293c6343e3963ec4a\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2024-07-15T13:56:44-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "289576-10-98-town-area",
+  "folder": "",
+  "files": [
+    {
+      "name": "town.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/289576-10-98-town-area/assets/town.rar",
+      "bytes": 86422,
+      "sha256": "c4d12c81d46358fe6465411fde9ff6947ff46b7d0fd3e4b983172d4585fc93ca",
+      "source_url": "https://otland.net/attachments/town-rar.86051/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 86422,
+  "archived_at": "2026-11-10T02:20:30+00:00"
+}

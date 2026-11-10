@@ -1,0 +1,37 @@
+{
+  "id": "40560",
+  "title": "[8.50] Edron [Including houses]",
+  "url": "https://otland.net/threads/8-50-edron-including-houses.40560/",
+  "thread_url": "https://otland.net/threads/8-50-edron-including-houses.40560/",
+  "version": "8.50",
+  "author": "Crewe",
+  "author_url": "https://otland.net/members/crewe.6349/",
+  "description": "Hello, I tracked the updated Edron map from tibia and decided to give it out here. This map contains the Edron houses (I added them myself, it's possible that I missed one or two house(s)). 5 Guildhalls. 83 Houses. This Edron map has the real tibia coords, which means if you run a real tibia map, all you have to do is to import this map including the houses and voíla, you're done. ~- Attachments edron850.rar edron850.rar 454.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 809\n\t\t\t\t\t· VirusTotal \"Look at the stars. The great kings of the past are up there, watching over us.\" - Mufasa ~ F l y d e",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Crewe · Jul 15, 2009 at 18:36\" data-lb-id=\"post-409165\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello, I tracked the updated Edron map from tibia and decided to give it out here.<br/>\n<br/>\n<ul>\n<li data-xf-list-type=\"ul\"> This map contains the Edron houses (I added them myself, it's possible that I missed one or two house(s)).</li>\n<li data-xf-list-type=\"ul\"> 5 Guildhalls.</li>\n<li data-xf-list-type=\"ul\"> 83 Houses.</li>\n<li data-xf-list-type=\"ul\"> This Edron map has the real tibia coords, which means if you run a real tibia map, all you have to do is to import this map including the houses and voíla, you're done.</li>\n</ul><br/>\n<br/>\n<br/>\n<br/>\n<b>~-</b></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-2545\"></a>\n<a class=\"file-preview\" href=\"/attachments/edron850-rar.2545/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>edron850.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"edron850.rar\">edron850.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t454.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 809\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/66f1cc12d3c62bc9fa3e82dfb30f7e48\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\">\"Look at the stars. The great kings of the past are up there, watching over us.\"<br/>\n- Mufasa<br/>\n<br/>\n~<b><span style=\"color: Black\">F</span></b><span style=\"color: DimGray\"><b>l</b></span><span style=\"color: Gray\"><b>y</b></span><span style=\"color: Silver\"><b>d</b></span><span style=\"color: White\"><b>e</b></span></div>\n</aside>\n",
+  "tags": [
+    "8.5",
+    "attached"
+  ],
+  "created_at": "2009-07-15T18:36:29-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "40560-8-50-edron-including-houses",
+  "folder": "",
+  "files": [
+    {
+      "name": "edron850.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.50/40560-8-50-edron-including-houses/assets/edron850.rar",
+      "bytes": 465257,
+      "sha256": "ccab886adaa1cba5cc40d90cbff9c22240847b697a2e2104c32ab9948b8274ba",
+      "source_url": "https://otland.net/attachments/edron850-rar.2545/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 465257,
+  "archived_at": "2026-11-10T02:22:30+00:00"
+}

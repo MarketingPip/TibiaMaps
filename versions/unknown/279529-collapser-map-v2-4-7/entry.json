@@ -1,0 +1,34 @@
+{
+  "id": "279529",
+  "title": "Collapser Map v2.4.7",
+  "url": "https://otland.net/threads/collapser-map-v2-4-7.279529/",
+  "thread_url": "https://otland.net/threads/collapser-map-v2-4-7.279529/",
+  "version": "Unknown",
+  "author": "Itutorial",
+  "author_url": "https://otland.net/members/itutorial.209303/",
+  "description": "This map was released here before and right were given away at this point. Since the map has been removed but I still had it archived. Attachments zulu_v2.4.7-live.otbm.zip zulu_v2.4.7-live.otbm.zip 22 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 465\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Jan 25, 2022",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Itutorial · Jan 25, 2022 at 20:49\" data-lb-id=\"post-2684316\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">This map was released here before and right were given away at this point. Since the map has been removed but I still had it archived.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-65101\"></a>\n<a class=\"file-preview\" href=\"/attachments/zulu_v2-4-7-live-otbm-zip.65101/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>zulu_v2.4.7-live.otbm.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"zulu_v2.4.7-live.otbm.zip\">zulu_v2.4.7-live.otbm.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t22 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 465\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/72a50ec041e059452515c3c6d97b3185\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Jan 25, 2022\" data-short=\"Jan '22\" data-time=\"22:04\" data-timestamp=\"1643166249\" datetime=\"2022-01-25T22:04:09-0500\" dir=\"auto\" title=\"Jan 25, 2022 at 22:04\">Jan 25, 2022</time>\n</div>\n",
+  "tags": [],
+  "created_at": "2022-01-25T20:49:19-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "279529-collapser-map-v2-4-7",
+  "folder": "",
+  "files": [
+    {
+      "name": "zulu_v2.4.7-live.otbm.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/279529-collapser-map-v2-4-7/assets/zulu_v2.4.7-live.otbm.zip",
+      "bytes": 23024319,
+      "sha256": "a4f9021a1f887c3be976c4f800949109b3c992b0c3b5a0062ab65ec2be2ccc15",
+      "source_url": "https://otland.net/attachments/zulu_v2-4-7-live-otbm-zip.65101/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 23024319,
+  "archived_at": "2026-11-10T02:20:21+00:00"
+}

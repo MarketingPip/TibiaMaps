@@ -1,0 +1,34 @@
+{
+  "id": "255222",
+  "title": "8.6 RPG Style map.",
+  "url": "https://otland.net/threads/8-6-rpg-style-map.255222/",
+  "thread_url": "https://otland.net/threads/8-6-rpg-style-map.255222/",
+  "version": "8.6",
+  "author": "Nigtwisj",
+  "author_url": "https://otland.net/members/nigtwisj.207776/",
+  "description": "I made a map a while back when i was practicing to get better at mapping. Im not gonna use it so im going to post it here to give back a little bit to the community. Its not the best map out there by any means but maybe someone will find some use for it. Im not supplying any of the scripts or npc's for the map itself. There is also some unfinished areas that i had plans for but never got around to doing. Spoiler: Minimap Attachments world.rar world.rar 4.8 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 1,350\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Nigtwisj · Nov 10, 2017 at 02:28\" data-lb-id=\"post-2474293\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I made a map a while back when i was practicing to get better at mapping. Im not gonna use it so im going to post it here to give back a little bit to the community.<br/>\n<br/>\nIts not the best map out there by any means but maybe someone will find some use for it.<br/>\nIm not supplying any of the scripts or npc's for the map itself. There is also some unfinished areas that i had plans for but never got around to doing. <br/>\n<br/>\n<div class=\"bbCodeSpoiler\">\n<button class=\"button bbCodeSpoiler-button button--longText\" data-xf-click=\"toggle\" data-xf-init=\"tooltip\" title=\"Click to reveal or hide spoiler\" type=\"button\"><span class=\"button-text\">\n<span>Spoiler: <span class=\"bbCodeSpoiler-button-title\">Minimap</span></span>\n</span></button>\n<div class=\"bbCodeSpoiler-content\">\n<div class=\"bbCodeBlock bbCodeBlock--spoiler\">\n<div class=\"bbCodeBlock-content\"><script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=https%3A%2F%2Fi.gyazo.com%2F6882ff7cdd9614549ed32747980134c0.jpg&amp;hash=3daa57ed7962ba14fe55b810c07b795f\" data-type=\"image\" style=\"\" title=\"6882ff7cdd9614549ed32747980134c0.jpg\">\n<img alt=\"6882ff7cdd9614549ed32747980134c0.jpg\" class=\"bbImage\" data-url=\"https://i.gyazo.com/6882ff7cdd9614549ed32747980134c0.jpg\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.gyazo.com%2F6882ff7cdd9614549ed32747980134c0.jpg&amp;hash=3daa57ed7962ba14fe55b810c07b795f\" title=\"\" width=\"\"/>\n</div></div>\n</div>\n</div>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-30890\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-rar.30890/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.rar\">world.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t4.8 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 1,350\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/f1bc1f6f4c455c492e8ad0b70bf38e73\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2017-11-10T02:28:40-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "255222-8-6-rpg-style-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (5).rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/255222-8-6-rpg-style-map/assets/world (5).rar",
+      "bytes": 5079834,
+      "sha256": "7436575e56e2bc98f1530a1dbb7a8b03662012b359fc27d8b945234881b1aa9f",
+      "source_url": "https://otland.net/attachments/world-rar.30890/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 5079834,
+  "archived_at": "2026-11-10T02:21:20+00:00"
+}

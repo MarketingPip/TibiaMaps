@@ -1,0 +1,38 @@
+{
+  "id": "151359",
+  "title": "[8.54] Inquisition",
+  "url": "https://otland.net/threads/8-54-inquisition.151359/",
+  "thread_url": "https://otland.net/threads/8-54-inquisition.151359/",
+  "version": "8.54",
+  "author": "Solaris Eclipsa",
+  "author_url": "https://otland.net/members/solaris-eclipsa.147309/",
+  "description": "As the title says, it is the Full inquisition. The monsters are not set but the map is the real tibia map. Might help some people, me personally, I have used it so why not help others. I dont think it needs any screenshots because its just the map. Enjoy. Attachments inquisition.zip inquisition.zip 194.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 37\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 17, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Solaris Eclipsa · Feb 12, 2012 at 16:57\" data-lb-id=\"post-1457944\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">As the title says, it is the Full inquisition. The monsters are not set but the map is the real tibia map.<br/>\nMight help some people, me personally, I have used it so why not help others.<br/>\n<br/>\nI dont think it needs any screenshots because its just the map.<br/>\n<br/>\nEnjoy.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29047\"></a>\n<a class=\"file-preview\" href=\"/attachments/inquisition-zip.29047/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>inquisition.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"inquisition.zip\">inquisition.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t194.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 37\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/cbc5dca7629962255d625371e73f5444\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 17, 2017\" data-short=\"Feb '17\" data-time=\"10:09\" data-timestamp=\"1487344179\" datetime=\"2017-02-17T10:09:39-0500\" dir=\"auto\" title=\"Feb 17, 2017 at 10:09\">Feb 17, 2017</time>\n</div>\n",
+  "tags": [
+    "8.54",
+    "attached",
+    "needss"
+  ],
+  "created_at": "2012-02-12T16:57:37-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "151359-8-54-inquisition",
+  "folder": "",
+  "files": [
+    {
+      "name": "inquisition.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.54/151359-8-54-inquisition/assets/inquisition.zip",
+      "bytes": 198771,
+      "sha256": "d342050854fc1c5c3abe26780ec2497dbb0834ae5ac96e73a3f7cab9f482a98b",
+      "source_url": "https://otland.net/attachments/inquisition-zip.29047/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 198771,
+  "archived_at": "2026-11-10T02:22:23+00:00"
+}

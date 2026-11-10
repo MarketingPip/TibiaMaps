@@ -1,0 +1,37 @@
+{
+  "id": "272646",
+  "title": "Temple RoXoR [Tibia 8.60]",
+  "url": "https://otland.net/threads/temple-roxor-tibia-8-60.272646/",
+  "thread_url": "https://otland.net/threads/temple-roxor-tibia-8-60.272646/",
+  "version": "Unknown",
+  "author": "Eryn",
+  "author_url": "https://otland.net/members/eryn.215347/",
+  "description": "I am publishing a temple made for my server to you Attachments Temple-RoXoR.otbm Temple-RoXoR.otbm 34.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 93\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Eryn · Sep 6, 2020 at 16:32\" data-lb-id=\"post-2625663\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I am publishing a temple made for my server to you<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/styl0-png.49576/\" data-type=\"image\" style=\"\" title=\"styl0.png\">\n<img alt=\"styl0.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"830\" loading=\"lazy\" src=\"https://otland.net/attachments/styl0-png.49576/\" title=\"styl0.png\" width=\"1215\"/>\n</div><div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/styl2-png.49578/\" data-type=\"image\" style=\"\" title=\"styl2.png\">\n<img alt=\"styl2.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"835\" loading=\"lazy\" src=\"https://otland.net/attachments/styl2-png.49578/\" title=\"styl2.png\" width=\"1216\"/>\n</div><div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/styl1-png.49577/\" data-type=\"image\" style=\"\" title=\"styl1.png\">\n<img alt=\"styl1.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"832\" loading=\"lazy\" src=\"https://otland.net/attachments/styl1-png.49577/\" title=\"styl1.png\" width=\"1216\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-49579\"></a>\n<a class=\"file-preview\" href=\"/attachments/temple-roxor-otbm.49579/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Temple-RoXoR.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Temple-RoXoR.otbm\">Temple-RoXoR.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t34.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 93\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/41ff436475815a3f43f5a0aec80d875e\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "eryn",
+    "roxor"
+  ],
+  "created_at": "2020-09-06T16:32:56-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "272646-temple-roxor-tibia-8-60",
+  "folder": "",
+  "files": [
+    {
+      "name": "Temple-RoXoR.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/272646-temple-roxor-tibia-8-60/assets/Temple-RoXoR.otbm",
+      "bytes": 35259,
+      "sha256": "53936d15f17e2676d79aafb3bec86b34f672412d02c1fc2503b465dd470d53e2",
+      "source_url": "https://otland.net/attachments/temple-roxor-otbm.49579/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 35259,
+  "archived_at": "2026-11-10T02:21:04+00:00"
+}

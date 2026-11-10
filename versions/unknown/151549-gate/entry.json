@@ -1,0 +1,37 @@
+{
+  "id": "151549",
+  "title": "Gate :)",
+  "url": "https://otland.net/threads/gate.151549/",
+  "thread_url": "https://otland.net/threads/gate.151549/",
+  "version": "Unknown",
+  "author": "Zysen",
+  "author_url": "https://otland.net/members/zysen.98047/",
+  "description": "Releasing a gate. Here you go /Zysen. Attachments bridge.otbm bridge.otbm 6.3 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 66\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 17, 2017 [Development] emiAAC [ MOD] Guild management [OpenTibia] OTItemEditor (10.1) [OpenTibia] Remere's Map Editor (7.4-10.34)",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Zysen · Feb 14, 2012 at 17:07\" data-lb-id=\"post-1460095\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Releasing a gate. Here you go <img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/><br/>\n<br/>\n<br/>\n/Zysen.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29039\"></a>\n<a class=\"file-preview\" href=\"/attachments/bridge-otbm.29039/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>bridge.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"bridge.otbm\">bridge.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t6.3 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 66\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/0e67d06a984f07f667f05bf7f519c369\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 17, 2017\" data-short=\"Feb '17\" data-time=\"09:46\" data-timestamp=\"1487342781\" datetime=\"2017-02-17T09:46:21-0500\" dir=\"auto\" title=\"Feb 17, 2017 at 09:46\">Feb 17, 2017</time>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><b><span style=\"color: #ff0000\">[Development]</span> <a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff251%2Femiaac-laravel-4-bootstrap-194526%2F&amp;hash=2f6cad7d863389865fbbc4102c0f22da\" href=\"https://otland.net/f251/emiaac-laravel-4-bootstrap-194526/\">emiAAC</a><br/>\n<a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff494%2Fmod-guild-management-197092%2F&amp;hash=53df858a13d22264e14b8b14ca4a0c01\" href=\"https://otland.net/f494/mod-guild-management-197092/\"><span style=\"color: #800080\">[</span></a><span style=\"color: #800080\">MOD]</span> <a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff494%2Fmod-guild-management-197092%2F&amp;hash=53df858a13d22264e14b8b14ca4a0c01\" href=\"https://otland.net/f494/mod-guild-management-197092/\">Guild management</a><br/>\n<span style=\"color: #008000\">[OpenTibia]</span> <a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff19%2Fotitemeditor-10-10-a-195669%2F&amp;hash=e8b9520e1d44137a51fa087ce2923aed\" href=\"https://otland.net/f19/otitemeditor-10-10-a-195669/\">OTItemEditor (10.1)</a><br/>\n<span style=\"color: #008000\">[OpenTibia]</span> <a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Ff19%2Fremeres-map-editor-updated-10-10-a-197378%2F&amp;hash=ea636788fca67ef2f9965b9e3fd93725\" href=\"https://otland.net/f19/remeres-map-editor-updated-10-10-a-197378/\">Remere's Map Editor (7.4-10.34)</a></b></div>\n</aside>\n",
+  "tags": [
+    "attached",
+    "needss"
+  ],
+  "created_at": "2012-02-14T17:07:57-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "151549-gate",
+  "folder": "",
+  "files": [
+    {
+      "name": "bridge.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/151549-gate/assets/bridge.otbm",
+      "bytes": 6409,
+      "sha256": "a5d0f3c19d10de8cae3687ea808fbfa0a5d5f23b2d39ab491f3d9bbfaa36b470",
+      "source_url": "https://otland.net/attachments/bridge-otbm.29039/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 6409,
+  "archived_at": "2026-11-10T02:22:03+00:00"
+}

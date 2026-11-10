@@ -1,0 +1,36 @@
+{
+  "id": "257479",
+  "title": "Ice Golem Map",
+  "url": "https://otland.net/threads/ice-golem-map.257479/",
+  "thread_url": "https://otland.net/threads/ice-golem-map.257479/",
+  "version": "Unknown",
+  "author": "Zayray38",
+  "author_url": "https://otland.net/members/zayray38.227272/",
+  "description": "I'm not a great map creator, but I made this map that you can have. First Floor: Second Floor Attachments Ice Golems By Zayray.otbm Ice Golems By Zayray.otbm 262.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 24\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Zayray38 · Feb 25, 2018 at 16:01\" data-lb-id=\"post-2492508\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I'm not a great map creator, but I made this map that you can have. <br/>\n<br/>\n<br/>\n<br/>\nFirst Floor: <br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/golemsf1-jpg.31836/\" data-type=\"image\" style=\"\" title=\"GolemsF1.JPG\">\n<img alt=\"GolemsF1.JPG\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"925\" loading=\"lazy\" src=\"https://otland.net/attachments/golemsf1-jpg.31836/\" title=\"GolemsF1.JPG\" width=\"1664\"/>\n</div> <br/>\nSecond Floor<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/golemsf2-jpg.31835/\" data-type=\"image\" style=\"\" title=\"GolemsF2.JPG\">\n<img alt=\"GolemsF2.JPG\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"924\" loading=\"lazy\" src=\"https://otland.net/attachments/golemsf2-jpg.31835/\" title=\"GolemsF2.JPG\" width=\"1667\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-31831\"></a>\n<a class=\"file-preview\" href=\"/attachments/ice-golems-by-zayray-otbm.31831/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ice Golems By Zayray.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Ice Golems By Zayray.otbm\">Ice Golems By Zayray.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t262.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 24\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/42906423682191a468f9b951d0ea3db9\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "map"
+  ],
+  "created_at": "2018-02-25T16:01:24-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "257479-ice-golem-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "Ice+Golems+By+Zayray.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/257479-ice-golem-map/assets/Ice+Golems+By+Zayray.otbm",
+      "bytes": 268361,
+      "sha256": "1c1c4d7aa7655d1bc3a6c18e1e6f9f983288781dbea7b37ebb4ab05b750735eb",
+      "source_url": "https://otland.net/attachments/ice-golems-by-zayray-otbm.31831/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 268361,
+  "archived_at": "2026-11-10T02:21:33+00:00"
+}

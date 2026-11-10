@@ -1,0 +1,38 @@
+{
+  "id": "52433",
+  "title": "[8.40] My own map",
+  "url": "https://otland.net/threads/8-40-my-own-map.52433/",
+  "thread_url": "https://otland.net/threads/8-40-my-own-map.52433/",
+  "version": "8.40",
+  "author": "Sazzoo",
+  "author_url": "https://otland.net/members/sazzoo.1289/",
+  "description": "Hello! This is my first map release . I've been working on this map for a few weeks. Please post here what you think about my map. As Topic says, this map is for Client 8.40. --Used Reverse mapeditor and later on i used yurez map editor i think . And also if you need a mapper on your ot, i would like to join . (I can also make spells, npc's and help with homepages). Attachments world.rar world.rar 456 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 262\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Sazzoo · Oct 4, 2009 at 14:42\" data-lb-id=\"post-528172\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello!<br/>\n<br/>\nThis is my first map release . <img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/><br/>\nI've been working on this map for a few weeks. <img alt=\":D\" class=\"smilie smilie--emoji\" data-shortname=\":D\" data-smilie=\"8\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f600.png\" title=\"Big Grin    :D\" width=\"64\"/><img alt=\":D\" class=\"smilie smilie--emoji\" data-shortname=\":D\" data-smilie=\"8\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f600.png\" title=\"Big Grin    :D\" width=\"64\"/><img alt=\":D\" class=\"smilie smilie--emoji\" data-shortname=\":D\" data-smilie=\"8\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f600.png\" title=\"Big Grin    :D\" width=\"64\"/><br/>\n<br/>\nPlease post here what you think about my map.<img alt=\":P\" class=\"smilie smilie--emoji\" data-shortname=\":P\" data-smilie=\"7\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f61b.png\" title=\"Stick Out Tongue    :P\" width=\"64\"/><br/>\n<br/>\nAs Topic says, this map is for Client 8.40. --Used Reverse mapeditor and later on i used yurez map editor i think . <img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/><img alt=\":)\" class=\"smilie smilie--emoji\" data-shortname=\":)\" data-smilie=\"1\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f642.png\" title=\"Smile    :)\" width=\"64\"/><br/>\n<br/>\nAnd also if you need a mapper on your ot, i would like to join . <img alt=\":D\" class=\"smilie smilie--emoji\" data-shortname=\":D\" data-smilie=\"8\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f600.png\" title=\"Big Grin    :D\" width=\"64\"/><br/>\n(I can also make spells, npc's and help with homepages).</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-2978\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-rar.2978/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.rar\">world.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t456 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 262\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/230eaec998d7ba7a780df03a6cc34ff3\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "8.4",
+    "attached",
+    "needss"
+  ],
+  "created_at": "2009-10-04T14:42:39-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "52433-8-40-my-own-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (14).rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.40/52433-8-40-my-own-map/assets/world (14).rar",
+      "bytes": 466923,
+      "sha256": "710c5adbf66dcebda2d12aa2d0f59574bcac62cc175a54b6fc2caeeceaecf113",
+      "source_url": "https://otland.net/attachments/world-rar.2978/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 466923,
+  "archived_at": "2026-11-10T02:22:31+00:00"
+}

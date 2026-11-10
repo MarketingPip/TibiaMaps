@@ -1,0 +1,36 @@
+{
+  "id": "210820",
+  "title": "Roshamuul",
+  "url": "https://otland.net/threads/roshamuul.210820/",
+  "thread_url": "https://otland.net/threads/roshamuul.210820/",
+  "version": "Unknown",
+  "author": "nawyrus",
+  "author_url": "https://otland.net/members/nawyrus.197401/",
+  "description": "I've found this map elsewhere, and since it is better than the other map I saw in this forum, I decided to share. It seems complete. Attachments Roshamuul.zip Roshamuul.zip 536.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 248\n\t\t\t\t\t· VirusTotal 10.31 Monster pack",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"nawyrus · Mar 6, 2014 at 14:12\" data-lb-id=\"post-2019953\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I've found this map elsewhere, and since it is better than the other map I saw in this forum, I decided to share. It seems complete.<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/minimap-png.24400/\" data-type=\"image\" style=\"\" title=\"minimap.png\">\n<img alt=\"minimap.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"396\" loading=\"lazy\" src=\"https://otland.net/attachments/minimap-png.24400/\" title=\"minimap.png\" width=\"268\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-24401\"></a>\n<a class=\"file-preview\" href=\"/attachments/roshamuul-zip.24401/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Roshamuul.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Roshamuul.zip\">Roshamuul.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t536.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 248\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/47687adfd1094e33b8809656ad94e8dc\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><span style=\"font-size: 15px\"><b><a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fotland.net%2Fthreads%2F10-31-monster-pack.211439%2F&amp;hash=c0a93506f81abad01ed87038fa459250\" href=\"https://otland.net/threads/10-31-monster-pack.211439/\">10.31 Monster pack</a></b></span></div>\n</aside>\n",
+  "tags": [
+    "attached"
+  ],
+  "created_at": "2014-03-06T14:12:17-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "210820-roshamuul",
+  "folder": "",
+  "files": [
+    {
+      "name": "Roshamuul.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/210820-roshamuul/assets/Roshamuul.zip",
+      "bytes": 549376,
+      "sha256": "dd1127725c73a4f7987c8bc8ba2e1b48aaa500bb55c42ff19b2756287eaa3c93",
+      "source_url": "https://otland.net/attachments/roshamuul-zip.24401/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 549376,
+  "archived_at": "2026-11-10T02:21:56+00:00"
+}

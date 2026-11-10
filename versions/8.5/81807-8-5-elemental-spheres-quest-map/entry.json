@@ -1,0 +1,37 @@
+{
+  "id": "81807",
+  "title": "[8.5] Elemental Spheres Quest - Map",
+  "url": "https://otland.net/threads/8-5-elemental-spheres-quest-map.81807/",
+  "thread_url": "https://otland.net/threads/8-5-elemental-spheres-quest-map.81807/",
+  "version": "8.5",
+  "author": "yetiq",
+  "author_url": "https://otland.net/members/yetiq.41961/",
+  "description": "Hello. I present you a map of the Elemental Spheres Quest. Locations - x: 33180 y: 32198 z: 13 = Fire Sphere - x: 33329 y: 32075 z: 13 = Earth Sphere - x: 33085 y: 32094 z: 13 = Energy Sphere - x: 33262 y: 32202 z: 13 = Ice Sphere - x: 33268 y: 31831 z: 10 = Main Room - x: 33267 y: 31836 z: 12 = Boss I used: - MapTracker v.1.2.1 - RME v.1.1.11 (Tibia v.8.5) - Tibiacam Screens: (dead image removed) Download: Mediafire mirror: elemental spheres.zip Attachments elemental spheres.zip elemental spheres.zip 114.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 75\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Mar 14, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"yetiq · May 9, 2010 at 10:18\" data-lb-id=\"post-839464\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello. I present you a map of the Elemental Spheres Quest.<br/>\n<br/>\n<b><u>Locations</u></b><br/>\n- x: 33180 y: 32198 z: 13 = Fire Sphere<br/>\n- x: 33329 y: 32075 z: 13 = Earth Sphere<br/>\n- x: 33085 y: 32094 z: 13 = Energy Sphere<br/>\n- x: 33262 y: 32202 z: 13 = Ice Sphere<br/>\n- x: 33268 y: 31831 z: 10 = Main Room<br/>\n- x: 33267 y: 31836 z: 12 = Boss<br/>\n<br/>\n<b><u>I used: </u></b><br/>\n - MapTracker v.1.2.1<br/>\n - RME v.1.1.11 (Tibia v.8.5)<br/>\n - Tibiacam<br/>\n<br/>\n<br/>\n<b><u>Screens:</u></b><br/>\n(dead image removed)<br/>\n<br/>\n<b><u>Download:</u></b><br/>\nMediafire mirror: <a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fwww.mediafire.com%2F%3Fcts8bnbahi8p7qx&amp;hash=0ce08a6b4d3cc84a84cfc9433410f76e\" href=\"http://www.mediafire.com/?cts8bnbahi8p7qx\" rel=\"nofollow ugc noopener\" target=\"_blank\">elemental spheres.zip</a></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29538\"></a>\n<a class=\"file-preview\" href=\"/attachments/elemental-spheres-zip.29538/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>elemental spheres.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"elemental spheres.zip\">elemental spheres.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t114.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 75\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/6d4cbe297347e90f1f816eefd5bb6a01\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Mar 14, 2017\" data-short=\"Mar '17\" data-time=\"00:34\" data-timestamp=\"1489466058\" datetime=\"2017-03-14T00:34:18-0400\" dir=\"auto\" title=\"Mar 14, 2017 at 00:34\">Mar 14, 2017</time>\n</div>\n",
+  "tags": [
+    "8.5",
+    "attached"
+  ],
+  "created_at": "2010-05-09T10:18:44-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "81807-8-5-elemental-spheres-quest-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "elemental+spheres.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.5/81807-8-5-elemental-spheres-quest-map/assets/elemental+spheres.zip",
+      "bytes": 117667,
+      "sha256": "34b3278beb04a01a9b9ef9206b690ae11bafe2d4b0fd6a9e72be110169e8f489",
+      "source_url": "https://otland.net/attachments/elemental-spheres-zip.29538/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 117667,
+  "archived_at": "2026-11-10T02:22:18+00:00"
+}

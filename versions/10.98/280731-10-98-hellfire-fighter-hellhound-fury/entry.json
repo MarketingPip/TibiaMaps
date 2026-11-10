@@ -1,0 +1,37 @@
+{
+  "id": "280731",
+  "title": "[10.98] Hellfire Fighter, Hellhound, Fury",
+  "url": "https://otland.net/threads/10-98-hellfire-fighter-hellhound-fury.280731/",
+  "thread_url": "https://otland.net/threads/10-98-hellfire-fighter-hellhound-fury.280731/",
+  "version": "10.98",
+  "author": "Karmia",
+  "author_url": "https://otland.net/members/karmia.217571/",
+  "description": "I'm using this for my own project but you can do whatever you want with it (based on \"Hellgorge\"). Client: 10.98 (you can downgrade by importing the map, if needed) Attachments hellfire.zip hellfire.zip 45.6 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 260\n\t\t\t\t\t· VirusTotal [12.XX] Karmia (SadTeam) Development - 2022 ​",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Karmia · Apr 25, 2022 at 10:41\" data-lb-id=\"post-2692906\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I'm using this for my own project but you can do whatever you want with it (based on \"Hellgorge\").<br/>\n<br/>\nClient: 10.98 (you can downgrade by importing the map, if needed)<br/>\n<br/>\n<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/hellfire-01-png.67303/\" data-type=\"image\" style=\"\" title=\"hellfire 01.png\">\n<img alt=\"hellfire 01.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"346\" loading=\"lazy\" src=\"https://otland.net/attachments/hellfire-01-png.67303/\" title=\"hellfire 01.png\" width=\"928\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-67304\"></a>\n<a class=\"file-preview\" href=\"/attachments/hellfire-zip.67304/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>hellfire.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"hellfire.zip\">hellfire.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t45.6 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 260\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/e89c6f06136f64dc8c8fc9522f23a53f\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><h3 class=\"bbHeading\"><a class=\"u-anchorTarget\" name=\"-12-xx-karmia-sadteam-development-2022\"></a><a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fotland.net%2Fthreads%2F12-xx-karmia-development-2022.278981%2F%23post-2680775&amp;hash=28f1d9b7a5f9a071503fd46f29f99d18\" href=\"https://otland.net/threads/12-xx-karmia-development-2022.278981/#post-2680775\"><b><span style=\"font-size: 15px\">[12.XX] Karmia (SadTeam) Development - 2022</span></b></a>​<a class=\"hoverLink\" href=\"#-12-xx-karmia-sadteam-development-2022\" title=\"Permanent link\"></a></h3></div>\n</aside>\n",
+  "tags": [
+    "hell",
+    "map"
+  ],
+  "created_at": "2022-04-25T10:41:21-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "280731-10-98-hellfire-fighter-hellhound-fury",
+  "folder": "",
+  "files": [
+    {
+      "name": "hellfire.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/280731-10-98-hellfire-fighter-hellhound-fury/assets/hellfire.zip",
+      "bytes": 46715,
+      "sha256": "980d2e847e0ece2b866616fe337b68b1893e221f20b3238f2a515f03df8f8327",
+      "source_url": "https://otland.net/attachments/hellfire-zip.67304/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 46715,
+  "archived_at": "2026-11-10T02:20:48+00:00"
+}

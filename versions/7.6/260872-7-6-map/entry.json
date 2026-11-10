@@ -1,0 +1,34 @@
+{
+  "id": "260872",
+  "title": "[7.6] MAP",
+  "url": "https://otland.net/threads/7-6-map.260872/",
+  "thread_url": "https://otland.net/threads/7-6-map.260872/",
+  "version": "7.6",
+  "author": "Drakonnan",
+  "author_url": "https://otland.net/members/drakonnan.144286/",
+  "description": "Hello I do not have time to finish the map photos > [7.6] Drakonnan Gallery bye. Attachments OTmap760.rar OTmap760.rar 952.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 550\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Drakonnan · Sep 30, 2018 at 09:14\" data-lb-id=\"post-2522321\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello<br/>\n<br/>\nI do not have time to finish the map<br/>\nphotos &gt; <a class=\"link link--internal\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fotland.net%2Fthreads%2F7-6-drakonnan-gallery.260476%2F&amp;hash=c54ddcabb280136cd62602b1c0035ee9\" href=\"https://otland.net/threads/7-6-drakonnan-gallery.260476/\">[7.6] Drakonnan Gallery</a><br/>\n<br/>\nbye.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-33044\"></a>\n<a class=\"file-preview\" href=\"/attachments/otmap760-rar.33044/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>OTmap760.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"OTmap760.rar\">OTmap760.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t952.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 550\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/253a4a80b7bd038f5ae8036db5665beb\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2018-09-30T09:14:23-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "260872-7-6-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "OTmap760.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/7.6/260872-7-6-map/assets/OTmap760.rar",
+      "bytes": 975763,
+      "sha256": "b92c7f4facd6c1d7edbb6d21a88936666435bc5c492fa2d87499485ed3ff2d09",
+      "source_url": "https://otland.net/attachments/otmap760-rar.33044/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 975763,
+  "archived_at": "2026-11-10T02:21:26+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "286632",
+  "title": "[13.20] Rotten Blood Quest Map",
+  "url": "https://otland.net/threads/13-20-rotten-blood-quest-map.286632/",
+  "thread_url": "https://otland.net/threads/13-20-rotten-blood-quest-map.286632/",
+  "version": "13.20",
+  "author": "mazarati",
+  "author_url": "https://otland.net/members/mazarati.229321/",
+  "description": "Use in Canary 13.20 {x = 34106, y = 32047, z = 13} Attachments rotten.otbm rotten.otbm 1.7 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 323\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"mazarati · Oct 16, 2023 at 17:12\" data-lb-id=\"post-2735751\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><div style=\"text-align: center\">Use in Canary 13.20<br/>\n<br/>\n{x = 34106, y = 32047, z = 13}<br/>\n<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/1697490628452-png.79312/\" data-type=\"image\" style=\"\" title=\"1697490628452.png\">\n<img alt=\"1697490628452.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"577\" loading=\"lazy\" src=\"https://otland.net/attachments/1697490628452-png.79312/\" title=\"1697490628452.png\" width=\"1101\"/>\n</div></div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-79313\"></a>\n<a class=\"file-preview\" href=\"/attachments/rotten-otbm.79313/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>rotten.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"rotten.otbm\">rotten.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t1.7 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 323\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/c29c52608012472792d6edeb473489e6\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "blood",
+    "canary",
+    "rotten"
+  ],
+  "created_at": "2023-10-16T17:12:07-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "286632-13-20-rotten-blood-quest-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "rotten.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.20/286632-13-20-rotten-blood-quest-map/assets/rotten.otbm",
+      "bytes": 1767825,
+      "sha256": "d453101862bf79e9be5f42128cf2063742a400ea8573d8c6cb218d0cdf66ce1d",
+      "source_url": "https://otland.net/attachments/rotten-otbm.79313/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "rotten (2).otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.20/286632-13-20-rotten-blood-quest-map/assets/rotten (2).otbm",
+      "bytes": 1768175,
+      "sha256": "5efb1150965d7aad30dbb72bf129095f8ab4944ed8c46c92c13042480f5489c5",
+      "source_url": "https://otland.net/attachments/rotten-otbm.86277/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 3536000,
+  "archived_at": "2026-11-10T02:20:23+00:00"
+}

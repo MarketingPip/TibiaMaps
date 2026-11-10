@@ -1,0 +1,15 @@
+Maps.rar was split into two parts because GitHub's API refuses to upload
+a single file over ~35 MB (the original is 45,026,916 bytes).
+
+To reassemble the original archive:
+
+    cat Maps.rar.001 Maps.rar.002 > Maps.rar
+
+Then verify the checksum:
+
+    sha256sum Maps.rar
+    # expected: 518852b2d868317f138830029181b2ff71ad9ba7be48c656effb4535dccf21d3
+
+Inside Maps.rar are 7 nested archives: worldArquitoTibiano.rar (43 MB),
+CarlinImperial.rar, DawnportElDourado.rar, Edron2.rar, FemorVille.rar,
+darashiaVelhoOeste.rar and forge.rar — each containing .otbm map files.

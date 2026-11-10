@@ -1,0 +1,34 @@
+{
+  "id": "291414",
+  "title": "[10.98]DHQ/ANNI hybrid quest by DemoniC",
+  "url": "https://otland.net/threads/10-98-dhq-anni-hybrid-quest-by-demonic.291414/",
+  "thread_url": "https://otland.net/threads/10-98-dhq-anni-hybrid-quest-by-demonic.291414/",
+  "version": "10.98",
+  "author": "Wazzup88",
+  "author_url": "https://otland.net/members/wazzup88.12974/",
+  "description": "Hello guys I have another small quest release today that I made a while back. It was inspired by both the Demon helmet quest/ Annihilator quest. I hope you guys enjoy it, and feel free to leave me a feedback if you like it, or not =]. Enter portal and you will arrive at the tile to the south, could also make it for a team if you wish, and if you want to make it harder the player can enter closer to the center. Switch is intended to open rock and spawn more monsters(can be demons or whatever) feel free to make it how you like. I do not have any kind of script to make it work, If someone makes one, Let me know and I can upload it here for the public to have. ( NOTE that this lava at the exit may not be walkable on your server, you may need to change it to another type of tile.) Attachments demonicquest2.otbm demonicquest2.otbm 24.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 42\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Wazzup88 · Mar 21, 2025 at 03:47\" data-lb-id=\"post-2770401\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello guys I have another small quest release today that I made a while back. It was inspired by both the Demon helmet quest/ Annihilator quest. <br/>\nI hope you guys enjoy it, and feel free to leave me a feedback if you like it, or not =].<br/>\n<br/>\nEnter portal and you will arrive at the tile to the south, could also make it for a team if you wish, and if you want to make it harder the player can enter closer to the center.<br/>\n<br/>\nSwitch is intended to open rock and spawn more monsters(can be demons or whatever) feel free to make it how you like. <br/>\n<br/>\nI do not have any kind of script to make it work, If someone makes one, Let me know and I can upload it here for the public to have.<br/>\n<br/>\n(<b>NOTE</b> that this lava at the exit may not be walkable on your server, you may need to change it to another type of tile.)<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/screenshot-2025-03-21-034059-webp.91138/\" data-type=\"image\" style=\"\" title=\"Screenshot 2025-03-21 034059.webp\">\n<img alt=\"Screenshot 2025-03-21 034059.webp\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"858\" loading=\"lazy\" src=\"https://otland.net/attachments/screenshot-2025-03-21-034059-webp.91138/\" title=\"Screenshot 2025-03-21 034059.webp\" width=\"973\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-91137\"></a>\n<a class=\"file-preview\" href=\"/attachments/demonicquest2-otbm.91137/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>demonicquest2.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"demonicquest2.otbm\">demonicquest2.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t24.9 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 42\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/34e66d6f2a0f210bbb4e4eb7ff346dcb\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2025-03-21T03:47:49-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "291414-10-98-dhq-anni-hybrid-quest-by-demonic",
+  "folder": "",
+  "files": [
+    {
+      "name": "demonicquest2.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/291414-10-98-dhq-anni-hybrid-quest-by-demonic/assets/demonicquest2.otbm",
+      "bytes": 25544,
+      "sha256": "086e1ed9af80f2f7f116faf1b80a723a5ca914b9a06711a0abb90a1461a31c2d",
+      "source_url": "https://otland.net/attachments/demonicquest2-otbm.91137/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 25544,
+  "archived_at": "2026-11-10T02:20:19+00:00"
+}

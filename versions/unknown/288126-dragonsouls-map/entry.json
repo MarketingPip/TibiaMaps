@@ -1,0 +1,40 @@
+{
+  "id": "288126",
+  "title": "Dragonsouls Map",
+  "url": "https://otland.net/threads/dragonsouls-map.288126/",
+  "thread_url": "https://otland.net/threads/dragonsouls-map.288126/",
+  "version": "Unknown",
+  "author": "johncore",
+  "author_url": "https://otland.net/members/johncore.230268/",
+  "description": "Hello everyone, it is with great dedication that I bring to this forum an exclusivity that only I had. Dragonsouls Map 11x 99%, has some sqm or border details that you may need to do, but it is 99% ready to use. Attachments world.zip world.zip 3.5 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 280\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"johncore · Feb 28, 2024 at 09:48\" data-lb-id=\"post-2745850\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello everyone, it is with great dedication that I bring to this forum an exclusivity that only I had.<br/>\n<br/>\n<b>Dragonsouls Map 11x</b> 99%, has some sqm or border details that you may need to do, but it is 99% ready to use.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-82536\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-zip.82536/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.zip\">world.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t3.5 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 280\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/3c01a0f9ad34c87d042501c9d52c40c7\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "dragonsoul",
+    "dragonsouls",
+    "otg",
+    "otgserver",
+    "tibia"
+  ],
+  "created_at": "2024-02-28T09:48:48-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "288126-dragonsouls-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (4).zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/288126-dragonsouls-map/assets/world (4).zip",
+      "bytes": 3687881,
+      "sha256": "93f45157df9982a096aaa493a5e7fd57950fce4560431d46e7c0474f703433d9",
+      "source_url": "https://otland.net/attachments/world-zip.82536/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 3687881,
+  "archived_at": "2026-11-10T02:20:33+00:00"
+}

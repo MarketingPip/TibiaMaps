@@ -1,0 +1,47 @@
+{
+  "id": "266725",
+  "title": "[MAP] issavi Full",
+  "url": "https://otland.net/threads/map-issavi-full.266725/",
+  "thread_url": "https://otland.net/threads/map-issavi-full.266725/",
+  "version": "Unknown",
+  "author": "PAPACU",
+  "author_url": "https://otland.net/members/papacu.235884/",
+  "description": "A great map that many are selling. follow here for free. Attachments issavi.otbm issavi.otbm 3.6 MB\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 466\n\t\t\t\t\t\u00b7 VirusTotal issavi-house.xml issavi-house.xml 53 bytes\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 175\n\t\t\t\t\t\u00b7 VirusTotal issavi-spawn.xml issavi-spawn.xml 55 bytes\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 202\n\t\t\t\t\t\u00b7 VirusTotal we do not forgive we do not forget we are papacu \u200b",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"PAPACU \u00b7 Oct 11, 2019 at 18:09\" data-lb-id=\"post-2576317\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><b>A</b> great map that many are selling.<br/>\nfollow here for free.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\">\u00a0</div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-39670\"></a>\n<a class=\"file-preview\" href=\"/attachments/issavi-otbm.39670/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>issavi.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"issavi.otbm\">issavi.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t3.6 MB\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 466\n\t\t\t\t\t\u00b7 <a href=\"https://www.virustotal.com/gui/search/9aaaf6f5cd1eef03d4c44032e3aaefcb\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-39671\"></a>\n<a class=\"file-preview\" href=\"/attachments/issavi-house-xml.39671/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-code\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>issavi-house.xml</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-code\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"issavi-house.xml\">issavi-house.xml</span>\n<div class=\"file-meta\">\n\t\t\t\t\t53 bytes\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 175\n\t\t\t\t\t\u00b7 <a href=\"https://www.virustotal.com/gui/search/2d3b0888210bf7f7ac517365cdbef7e3\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-39672\"></a>\n<a class=\"file-preview\" href=\"/attachments/issavi-spawn-xml.39672/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-code\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>issavi-spawn.xml</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-code\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"issavi-spawn.xml\">issavi-spawn.xml</span>\n<div class=\"file-meta\">\n\t\t\t\t\t55 bytes\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 202\n\t\t\t\t\t\u00b7 <a href=\"https://www.virustotal.com/gui/search/bf6f49096174f8e78d3f0d612de77844\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><div style=\"text-align: center\">we do not forgive<br/>\nwe do not forget<br/>\nwe are <b>papacu</b>\u200b</div></div>\n</aside>\n",
+  "tags": [
+    "issavi"
+  ],
+  "created_at": "2019-10-11T18:09:41-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "266725-map-issavi-full",
+  "folder": "",
+  "files": [
+    {
+      "name": "issavi.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/266725-map-issavi-full/assets/issavi.otbm",
+      "bytes": 3800987,
+      "sha256": "12462755bd57e9b7d58f755d14a7a02759b12594467fe909bbeca3c629ec971a",
+      "source_url": "https://otland.net/attachments/issavi-otbm.39670/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "issavi.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/266725-map-issavi-full/assets/issavi.otbm",
+      "bytes": 3800987,
+      "sha256": "12462755bd57e9b7d58f755d14a7a02759b12594467fe909bbeca3c629ec971a",
+      "source_url": "https://otland.net/attachments/issavi-otbm.40573/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": ""
+    }
+  ],
+  "failed": [],
+  "bytes": 9114517,
+  "archived_at": "2026-11-10T02:20:41+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "264102",
+  "title": "MOBA Map [10.98]",
+  "url": "https://otland.net/threads/moba-map-10-98.264102/",
+  "thread_url": "https://otland.net/threads/moba-map-10-98.264102/",
+  "version": "10.98",
+  "author": "Sajgon",
+  "author_url": "https://otland.net/members/sajgon.221620/",
+  "description": "Hello friends, I am releasing a MOBA Map used in my on-hold project champsbattle. The map is done by bump and purchased by me. You can use it however you like Kind regards Sajgon Attachments moba.otbm moba.otbm 486.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 296\n\t\t\t\t\t· VirusTotal ​",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Sajgon · Apr 13, 2019 at 10:22\" data-lb-id=\"post-2552217\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello friends, I am releasing a MOBA Map used in my on-hold project champsbattle. <br/>\n<br/>\nThe map is done by bump and purchased by me. You can use it however you like <img alt=\";)\" class=\"smilie smilie--emoji\" data-shortname=\";)\" data-smilie=\"2\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f609.png\" title=\"Wink    ;)\" width=\"64\"/><br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/mobamap-png.35955/\" data-type=\"image\" style=\"width: 458px\" title=\"35955\">\n<img alt=\"35955\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"895\" loading=\"lazy\" src=\"https://otland.net/attachments/mobamap-png.35955/\" title=\"35955\" width=\"1129\"/>\n</div><br/>\n<br/>\nKind regards<br/>\nSajgon</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-35956\"></a>\n<a class=\"file-preview\" href=\"/attachments/moba-otbm.35956/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>moba.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"moba.otbm\">moba.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t486.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 296\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/893669d8b5c88e35fc86aa631ff6ac02\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><div style=\"text-align: center\"><br/>\n<a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fmidhem.com&amp;hash=5e63ab260cdcaaf113131271ab96d2fe\" href=\"https://midhem.com\" rel=\"nofollow ugc noopener\" target=\"_blank\"><img class=\"bbImage\" data-url=\"https://i.imgur.com/qMYQyre.png\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FqMYQyre.png&amp;hash=7c94e69e61b8f1705a01c67f739a8651\" style=\"\" width=\"\"/></a>​</div></div>\n</aside>\n",
+  "tags": [],
+  "created_at": "2019-04-13T10:22:03-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "264102-moba-map-10-98",
+  "folder": "",
+  "files": [
+    {
+      "name": "moba.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/264102-moba-map-10-98/assets/moba.otbm",
+      "bytes": 498102,
+      "sha256": "5309a4b7824e26f994833c7068bcbb7ed18b4f6a49e77efe7403b3d8360b7754",
+      "source_url": "https://otland.net/attachments/moba-otbm.35956/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "sajgon+-+moba1v1.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/264102-moba-map-10-98/assets/sajgon+-+moba1v1.otbm",
+      "bytes": 56074,
+      "sha256": "c400ac44a73066df2456aea4054dff525a6f8f1572a29be860e47959735c9222",
+      "source_url": "https://otland.net/attachments/sajgon-moba1v1-otbm.36297/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 554176,
+  "archived_at": "2026-11-10T02:21:19+00:00"
+}

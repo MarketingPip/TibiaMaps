@@ -1,0 +1,34 @@
+{
+  "id": "287710",
+  "title": "[10.98] Another deposit",
+  "url": "https://otland.net/threads/10-98-another-deposit.287710/",
+  "thread_url": "https://otland.net/threads/10-98-another-deposit.287710/",
+  "version": "10.98",
+  "author": "Kuzyn",
+  "author_url": "https://otland.net/members/kuzyn.70232/",
+  "description": "Hey, I found another deposit made by me some years ago and I decided to share it with you, feel free to use it anywhere. Tibia protocol: 10.98 Attachments KuzynDepot2.rar KuzynDepot2.rar 4.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 126\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Kuzyn · Jan 17, 2024 at 05:39\" data-lb-id=\"post-2742594\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hey, I found another deposit made by me some years ago and I decided to share it with you, feel free to use it anywhere.<br/>\n<br/>\n<b><span style=\"color: rgb(184, 49, 47)\">Tibia protocol:</span> 10.98<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FJ5S9E2n.gif&amp;hash=2e8a0e49b0484bc76ced87bb1340c6a3\" data-type=\"image\" style=\"\" title=\"J5S9E2n.gif\">\n<img alt=\"J5S9E2n.gif\" class=\"bbImage\" data-url=\"https://i.imgur.com/J5S9E2n.gif\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FJ5S9E2n.gif&amp;hash=2e8a0e49b0484bc76ced87bb1340c6a3\" title=\"\" width=\"\"/>\n</div></b></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-81478\"></a>\n<a class=\"file-preview\" href=\"/attachments/kuzyndepot2-rar.81478/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>KuzynDepot2.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"KuzynDepot2.rar\">KuzynDepot2.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t4.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 126\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/770b7a27d4f3ab6e32635dc2edf560a4\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2024-01-17T05:39:53-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "287710-10-98-another-deposit",
+  "folder": "",
+  "files": [
+    {
+      "name": "KuzynDepot2.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/10.98/287710-10-98-another-deposit/assets/KuzynDepot2.rar",
+      "bytes": 4606,
+      "sha256": "89534dca2ad7b924efd7d886ea2fc1a04f50a94335ea19aef195cbb6e917df9a",
+      "source_url": "https://otland.net/attachments/kuzyndepot2-rar.81478/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 4606,
+  "archived_at": "2026-11-10T02:20:34+00:00"
+}

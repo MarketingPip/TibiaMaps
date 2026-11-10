@@ -1,0 +1,38 @@
+{
+  "id": "249238",
+  "title": "[7.70] Real Tibia Map + full spawnlist.",
+  "url": "https://otland.net/threads/7-70-real-tibia-map-full-spawnlist.249238/",
+  "thread_url": "https://otland.net/threads/7-70-real-tibia-map-full-spawnlist.249238/",
+  "version": "7.70",
+  "author": "Mindee",
+  "author_url": "https://otland.net/members/mindee.214611/",
+  "description": "I've parsed it from realots files, so map still has many \"disguised\" tiles. You will need to replace them by yourself. Spawnlist contains all monsters and npcs. Mega: https://mega.nz/#!XQpWCCpa!6NWR5FmLhXzmMjJ55husUZCUp-Lu0kYPAsXyiLGMER0 Virustotal: https://www.virustotal.com/lt/file/...0a0baeaac18e58b0f95d637a/analysis/1486468221/ Attachments world.7z world.7z 6.4 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 669\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Mindee · Feb 7, 2017 at 06:52\" data-lb-id=\"post-2422225\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I've parsed it from realots files, so map still has many \"disguised\" tiles. You will need to replace them by yourself.<br/>\nSpawnlist contains all monsters and npcs.<br/>\n<br/>\nMega: <a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fmega.nz%2F%23%21XQpWCCpa%216NWR5FmLhXzmMjJ55husUZCUp-Lu0kYPAsXyiLGMER0&amp;hash=0161a51970a3afbc2c80dd43dc2956b5\" href=\"https://mega.nz/#!XQpWCCpa!6NWR5FmLhXzmMjJ55husUZCUp-Lu0kYPAsXyiLGMER0\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://mega.nz/#!XQpWCCpa!6NWR5FmLhXzmMjJ55husUZCUp-Lu0kYPAsXyiLGMER0</a><br/>\nVirustotal: <a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fwww.virustotal.com%2Flt%2Ffile%2Fe20c354869a8973ef2c21ce6bcec00048784f0cd0a0baeaac18e58b0f95d637a%2Fanalysis%2F1486468221%2F&amp;hash=2b71a21b4e0a082b44dcfdb2b65a63ee\" href=\"https://www.virustotal.com/lt/file/e20c354869a8973ef2c21ce6bcec00048784f0cd0a0baeaac18e58b0f95d637a/analysis/1486468221/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.virustotal.com/lt/file/...0a0baeaac18e58b0f95d637a/analysis/1486468221/</a></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-28919\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-7z.28919/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.7z</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.7z\">world.7z</span>\n<div class=\"file-meta\">\n\t\t\t\t\t6.4 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 669\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/8e59d508a5889f9f9196fea912e92094\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "7.7",
+    "attached",
+    "rlmap"
+  ],
+  "created_at": "2017-02-07T06:52:23-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "249238-7-70-real-tibia-map-full-spawnlist",
+  "folder": "",
+  "files": [
+    {
+      "name": "world.7z",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/7.70/249238-7-70-real-tibia-map-full-spawnlist/assets/world.7z",
+      "bytes": 6758547,
+      "sha256": "e20c354869a8973ef2c21ce6bcec00048784f0cd0a0baeaac18e58b0f95d637a",
+      "source_url": "https://otland.net/attachments/world-7z.28919/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 6758547,
+  "archived_at": "2026-11-10T02:20:55+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "151938",
+  "title": "Mountain Spawn with some caves",
+  "url": "https://otland.net/threads/mountain-spawn-with-some-caves.151938/",
+  "thread_url": "https://otland.net/threads/mountain-spawn-with-some-caves.151938/",
+  "version": "Unknown",
+  "author": "Melhor",
+  "author_url": "https://otland.net/members/melhor.73231/",
+  "description": "I made this spawn a while ago, I don't use it so i'll share it Picture: There's also some caves inside Attachments spawn.otbm spawn.otbm 443 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 55\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 17, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Melhor · Feb 18, 2012 at 15:44\" data-lb-id=\"post-1463870\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">I made this spawn a while ago, I don't use it so i'll share it <img alt=\":p\" class=\"smilie smilie--emoji\" data-shortname=\":p\" data-smilie=\"7\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f61b.png\" title=\"Stick Out Tongue    :p\" width=\"64\"/><br/>\n<br/>\n<br/>\nPicture:<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=http%3A%2F%2Fi44.tinypic.com%2Fjzfajp.png&amp;hash=b22ffb67e19532232905d6257ca2783c\" data-type=\"image\" style=\"\" title=\"jzfajp.png\">\n<img alt=\"jzfajp.png\" class=\"bbImage\" data-url=\"http://i44.tinypic.com/jzfajp.png\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=http%3A%2F%2Fi44.tinypic.com%2Fjzfajp.png&amp;hash=b22ffb67e19532232905d6257ca2783c\" title=\"\" width=\"\"/>\n</div><br/>\n<br/>\nThere's also some caves inside</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-29061\"></a>\n<a class=\"file-preview\" href=\"/attachments/spawn-otbm.29061/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>spawn.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"spawn.otbm\">spawn.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t443 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 55\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/0f3140f2cc79be25bc6d1702192cd4c4\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 17, 2017\" data-short=\"Feb '17\" data-time=\"10:31\" data-timestamp=\"1487345478\" datetime=\"2017-02-17T10:31:18-0500\" dir=\"auto\" title=\"Feb 17, 2017 at 10:31\">Feb 17, 2017</time>\n</div>\n",
+  "tags": [
+    "attached"
+  ],
+  "created_at": "2012-02-18T15:44:31-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "151938-mountain-spawn-with-some-caves",
+  "folder": "",
+  "files": [
+    {
+      "name": "spawn.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/151938-mountain-spawn-with-some-caves/assets/spawn.otbm",
+      "bytes": 453624,
+      "sha256": "ebb91c13730c7589328202c7edf9856ee400d401e712441bfc91b17d471fa725",
+      "source_url": "https://otland.net/attachments/spawn-otbm.29061/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 453624,
+  "archived_at": "2026-11-10T02:22:22+00:00"
+}

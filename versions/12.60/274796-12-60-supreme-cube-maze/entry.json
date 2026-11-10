@@ -1,0 +1,34 @@
+{
+  "id": "274796",
+  "title": "[12.60] Supreme Cube Maze",
+  "url": "https://otland.net/threads/12-60-supreme-cube-maze.274796/",
+  "thread_url": "https://otland.net/threads/12-60-supreme-cube-maze.274796/",
+  "version": "12.60",
+  "author": "Onimusha",
+  "author_url": "https://otland.net/members/onimusha.22167/",
+  "description": "This is an unfinished version, but the main rooms are about 98% done. Im using RME 12.60 from otbr. Print: Pr Attachments suprememazecube.rar suprememazecube.rar 10.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 117\n\t\t\t\t\t· VirusTotal [ < O > ]",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Onimusha · Feb 13, 2021 at 13:34\" data-lb-id=\"post-2646285\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">This is an unfinished version, but the main rooms are about 98% done.<br/>\nIm using RME 12.60 from otbr.<br/>\n<br/>\nPrint:<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/1613240917565-png.54949/\" data-type=\"image\" style=\"\" title=\"1613240917565.png\">\n<img alt=\"1613240917565.png\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"879\" loading=\"lazy\" src=\"https://otland.net/attachments/1613240917565-png.54949/\" title=\"1613240917565.png\" width=\"1275\"/>\n</div><br/>\nPr</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-54950\"></a>\n<a class=\"file-preview\" href=\"/attachments/suprememazecube-rar.54950/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>suprememazecube.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"suprememazecube.rar\">suprememazecube.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t10.1 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 117\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/5e9d188688eb32566891b28d3dafd6ad\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><span style=\"color: rgb(65, 168, 95)\">[</span><span style=\"color: rgb(250, 197, 28)\">&lt;</span><span style=\"color: rgb(41, 105, 176)\">O</span><span style=\"color: rgb(250, 197, 28)\">&gt;</span><span style=\"color: rgb(65, 168, 95)\">]</span></div>\n</aside>\n",
+  "tags": [],
+  "created_at": "2021-02-13T13:34:42-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "274796-12-60-supreme-cube-maze",
+  "folder": "",
+  "files": [
+    {
+      "name": "suprememazecube.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/12.60/274796-12-60-supreme-cube-maze/assets/suprememazecube.rar",
+      "bytes": 10320,
+      "sha256": "8b197018bc7f6a5842bfdb3513b8678bf6bcf2585d8f6c864795ac5e90eca872",
+      "source_url": "https://otland.net/attachments/suprememazecube-rar.54950/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 10320,
+  "archived_at": "2026-11-10T02:20:55+00:00"
+}

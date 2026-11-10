@@ -1,0 +1,34 @@
+{
+  "id": "304092",
+  "title": "[8.6] Prestige Imperia Map",
+  "url": "https://otland.net/threads/8-6-prestige-imperia-map.304092/",
+  "thread_url": "https://otland.net/threads/8-6-prestige-imperia-map.304092/",
+  "version": "8.6",
+  "author": "aledro3",
+  "author_url": "https://otland.net/members/aledro3.245396/",
+  "description": "Hello to the entire Otland community, warm greetings. I'm sharing the Prestige Imperia map with the community, for the Mexican server 8.6. It's about 50% complete. It's important to note that it doesn't include hunts, only main areas like the temple, the city, and a few others. I hope you enjoy it and will use it for future projects. Cheers! If u have any question please, write me. ​ Attachments world.zip world.zip 351.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 168\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Mar 7, 2026",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"aledro3 · Mar 5, 2026 at 17:26\" data-lb-id=\"post-2798700\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><b>Hello to the entire Otland community, warm greetings. I'm sharing the Prestige Imperia map with the community, for the Mexican server 8.6.</b><br/>\n<br/>\n<div style=\"text-align: center\"><b>It's about 50% complete. It's important to note that it doesn't include hunts, only main areas like the temple, the city, and a few others. I hope you enjoy it and will use it for future projects. Cheers!<br/>\n<br/>\nIf u have any question please, write me.<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/1772749561024-webp.98753/\" data-type=\"image\" style=\"\" title=\"1772749561024.webp\">\n<img alt=\"1772749561024.webp\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"880\" loading=\"lazy\" src=\"https://otland.net/attachments/1772749561024-webp.98753/\" title=\"1772749561024.webp\" width=\"1884\"/>\n</div></b>​</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-98810\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-zip.98810/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.zip\">world.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t351.4 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 168\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/4539a4987c2e3e21b1400501c655bd92\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Mar 7, 2026\" data-short=\"Mar 7\" data-time=\"09:02\" data-timestamp=\"1772892152\" datetime=\"2026-03-07T09:02:32-0500\" dir=\"auto\" title=\"Mar 7, 2026 at 09:02\">Mar 7, 2026</time>\n</div>\n",
+  "tags": [],
+  "created_at": "2026-03-05T17:26:07-0500",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "304092-8-6-prestige-imperia-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (2).zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/304092-8-6-prestige-imperia-map/assets/world (2).zip",
+      "bytes": 359815,
+      "sha256": "c683644e7d40c03dfa26433f64f499a4aca09f9914aa0903274fc02addd6a5c7",
+      "source_url": "https://otland.net/attachments/world-zip.98810/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 359815,
+  "archived_at": "2026-11-10T02:20:06+00:00"
+}

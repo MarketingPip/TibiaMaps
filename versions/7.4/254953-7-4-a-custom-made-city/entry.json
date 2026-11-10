@@ -1,0 +1,38 @@
+{
+  "id": "254953",
+  "title": "7.4 - A custom made city",
+  "url": "https://otland.net/threads/7-4-a-custom-made-city.254953/",
+  "thread_url": "https://otland.net/threads/7-4-a-custom-made-city.254953/",
+  "version": "7.4",
+  "author": "ond",
+  "author_url": "https://otland.net/members/ond.7065/",
+  "description": "Hello, I have this map of a custom made city me and @Kaspar made, we will never finish it, but perhaps someone will have use for it. Attachments world.zip world.zip 276.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 322\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"ond · Oct 25, 2017 at 13:59\" data-lb-id=\"post-2471456\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello,<br/>\n<br/>\nI have this map of a custom made city me and <a class=\"username\" data-user-id=\"218077\" data-username=\"@Kaspar\" data-xf-init=\"member-tooltip\" href=\"https://otland.net/members/218077/\">@Kaspar</a> made, we will never finish it, but perhaps someone will have use for it. <br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FGBVrvYO.jpg&amp;hash=45aa343f8901aaf080ba14cf07fd2a11\" data-type=\"image\" style=\"\" title=\"GBVrvYO.jpg\">\n<img alt=\"GBVrvYO.jpg\" class=\"bbImage\" data-url=\"https://i.imgur.com/GBVrvYO.jpg\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FGBVrvYO.jpg&amp;hash=45aa343f8901aaf080ba14cf07fd2a11\" title=\"\" width=\"\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-30783\"></a>\n<a class=\"file-preview\" href=\"/attachments/world-zip.30783/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>world.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"world.zip\">world.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t276.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 322\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/2237b9db26177eeb7a8f4f25c3b0dbe9\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "7.4",
+    "custom",
+    "map"
+  ],
+  "created_at": "2017-10-25T13:59:24-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "254953-7-4-a-custom-made-city",
+  "folder": "",
+  "files": [
+    {
+      "name": "world (7).zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/7.4/254953-7-4-a-custom-made-city/assets/world (7).zip",
+      "bytes": 283333,
+      "sha256": "9ab11754b51b059cb008b5253daae7305521799ebf2045d9605a57ab2468f45b",
+      "source_url": "https://otland.net/attachments/world-zip.30783/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 283333,
+  "archived_at": "2026-11-10T02:21:34+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "289874",
+  "title": "[13.40] Candia",
+  "url": "https://otland.net/threads/13-40-candia.289874/",
+  "thread_url": "https://otland.net/threads/13-40-candia.289874/",
+  "version": "13.40",
+  "author": "mazarati",
+  "author_url": "https://otland.net/members/mazarati.229321/",
+  "description": "Use in Canary 13.40 {x = 33429, y = 32145, z = 7} \u200b Attachments Candia.zip Candia.zip 160.3 KB\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 176\n\t\t\t\t\t\u00b7 VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"mazarati \u00b7 Aug 27, 2024 at 01:32\" data-lb-id=\"post-2759052\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><div style=\"text-align: center\">Use in Canary 13.40<br/>\n<br/>\n{x = 33429, y = 32145, z = 7}<br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/candia-webp.86820/\" data-type=\"image\" style=\"\" title=\"Candia.webp\">\n<img alt=\"Candia.webp\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"569\" loading=\"lazy\" src=\"https://otland.net/attachments/candia-webp.86820/\" title=\"Candia.webp\" width=\"1094\"/>\n</div><br/>\u200b</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\">\u00a0</div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-86821\"></a>\n<a class=\"file-preview\" href=\"/attachments/candia-zip.86821/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Candia.zip</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Candia.zip\">Candia.zip</span>\n<div class=\"file-meta\">\n\t\t\t\t\t160.3 KB\n\t\t\t\t\t\n\t\t\t\t\t\u00b7 Views: 176\n\t\t\t\t\t\u00b7 <a href=\"https://www.virustotal.com/gui/search/eefade94f053d1bd05f8a7de4019a6e0\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [
+    "canary",
+    "candia",
+    "map"
+  ],
+  "created_at": "2024-08-27T01:32:34-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "289874-13-40-candia",
+  "folder": "",
+  "files": [
+    {
+      "name": "Candia.zip",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.40/289874-13-40-candia/assets/Candia.zip",
+      "bytes": 164187,
+      "sha256": "1417b15f5bf31da3e8f87342459a78c4350d4432237ed82425134ecc6ea32cfd",
+      "source_url": "https://otland.net/attachments/candia-zip.86821/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 193365,
+  "archived_at": "2026-11-10T02:20:19+00:00"
+}

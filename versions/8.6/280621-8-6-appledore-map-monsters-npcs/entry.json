@@ -1,0 +1,34 @@
+{
+  "id": "280621",
+  "title": "8.6 Appledore Map/Monsters/Npcs",
+  "url": "https://otland.net/threads/8-6-appledore-map-monsters-npcs.280621/",
+  "thread_url": "https://otland.net/threads/8-6-appledore-map-monsters-npcs.280621/",
+  "version": "8.6",
+  "author": "Mstd",
+  "author_url": "https://otland.net/members/mstd.215921/",
+  "description": "This map is the end result of 10 years of frustration <cough> mapmaking </cough>. It borrows from the Forgotten Server map and also has a few spawns that were imported from other mapmakers. As for the rest, 90% of the mapwork is original, including four cities - one of each: human, elven, dwarven, and cyclopean themes. The elven and dwarven cities were never finished. The elven city is usable. However, the dwarven city has no entrance. The dwarven city would probably be usable, I just never got around to connecting the tunnels that were to be the entry-way. The map was made by three brothers. We haven't touched it in years. It seemed a shame to let it sit on my hard-drive unused. I included the monsters and npcs folders. However, you will need to update RME to include them if you want the customs to load/save in RME. I no longer have a working build for RME. If you do the work, and PM me the file, I will update this post. Else, feel free to reupload them yourself. All I ask is that the map-name remain the same. Attachments appledore.rar appledore.rar 13.8 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 502\n\t\t\t\t\t· VirusTotal",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Mstd · Apr 17, 2022 at 20:52\" data-lb-id=\"post-2692091\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">This map is the end result of 10 years of frustration &lt;cough&gt; mapmaking &lt;/cough&gt;. It borrows from the Forgotten Server map and also has a few spawns that were imported from other mapmakers. As for the rest, 90% of the mapwork is original, including four cities - one of each: human, elven, dwarven, and cyclopean themes. The elven and dwarven cities were never finished. The elven city is usable. However, the dwarven city has no entrance. The dwarven city would probably be usable, I just never got around to connecting the tunnels that were to be the entry-way.<br/>\n<br/>\nThe map was made by three brothers. We haven't touched it in years. It seemed a shame to let it sit on my hard-drive unused. I included the monsters and npcs folders. However, you will need to update RME to include them if you want the customs to load/save in RME. I no longer have a working build for RME. If you do the work, and PM me the file, I will update this post. Else, feel free to reupload them yourself. All I ask is that the map-name remain the same.</div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-67113\"></a>\n<a class=\"file-preview\" href=\"/attachments/appledore-rar.67113/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>appledore.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"appledore.rar\">appledore.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t13.8 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 502\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/7a1a539bbdcb17ae02342d6ae2691f2d\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n",
+  "tags": [],
+  "created_at": "2022-04-17T20:52:38-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "280621-8-6-appledore-map-monsters-npcs",
+  "folder": "",
+  "files": [
+    {
+      "name": "appledore.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/280621-8-6-appledore-map-monsters-npcs/assets/appledore.rar",
+      "bytes": 14422733,
+      "sha256": "5b26596c4d5796a4dfab66f45994d1f3bccd30be90c1f8959b897122fb778f8d",
+      "source_url": "https://otland.net/attachments/appledore-rar.67113/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 14422733,
+  "archived_at": "2026-11-10T02:20:49+00:00"
+}

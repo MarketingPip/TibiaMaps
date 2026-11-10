@@ -1,0 +1,34 @@
+{
+  "id": "289851",
+  "title": "[13.40] Candia City (Converted to TFS)",
+  "url": "https://otland.net/threads/13-40-candia-city-converted-to-tfs.289851/",
+  "thread_url": "https://otland.net/threads/13-40-candia-city-converted-to-tfs.289851/",
+  "version": "13.40",
+  "author": "Nottinghster",
+  "author_url": "https://otland.net/members/nottinghster.3619/",
+  "description": "Attachments candia.otbm candia.otbm 447.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 64\n\t\t\t\t\t· VirusTotal !!! Tibia World RPG Owner/Developer !!! https://image.ibb.co/gw8MUQ/banner.jpg ​",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Nottinghster · Aug 24, 2024 at 16:07\" data-lb-id=\"post-2758896\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"https://otland.net/attachments/1724529999559-webp.86763/\" data-type=\"image\" style=\"\" title=\"1724529999559.webp\">\n<img alt=\"1724529999559.webp\" class=\"bbImage\" data-url=\"\" data-zoom-target=\"1\" height=\"1040\" loading=\"lazy\" src=\"https://otland.net/attachments/1724529999559-webp.86763/\" title=\"1724529999559.webp\" width=\"1920\"/>\n</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-86764\"></a>\n<a class=\"file-preview\" href=\"/attachments/candia-otbm.86764/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>candia.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"candia.otbm\">candia.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t447.5 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 64\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/7ecc15890bb6fb0e561383e5c58e81ab\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\"><div style=\"text-align: center\"><b><span style=\"font-size: 15px\">!!! Tibia World RPG Owner/Developer !!!</span></b><br/>\n<a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=https%3A%2F%2Fimage.ibb.co%2Fgw8MUQ%2Fbanner.jpg&amp;hash=a11a9de6ed32d18921ee1f535a78e3f0\" href=\"https://image.ibb.co/gw8MUQ/banner.jpg\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://image.ibb.co/gw8MUQ/banner.jpg</a>​</div></div>\n</aside>\n",
+  "tags": [],
+  "created_at": "2024-08-24T16:07:44-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "datapack",
+  "slug": "289851-13-40-candia-city-converted-to-tfs",
+  "folder": "",
+  "files": [
+    {
+      "name": "candia.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/13.40/289851-13-40-candia-city-converted-to-tfs/assets/candia.otbm",
+      "bytes": 458196,
+      "sha256": "f96a3c684d5a830af7c70e1b3b233c9067ae97444b2ccb37e21106ae434f24fa",
+      "source_url": "https://otland.net/attachments/candia-otbm.86764/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 458196,
+  "archived_at": "2026-11-10T02:20:22+00:00"
+}

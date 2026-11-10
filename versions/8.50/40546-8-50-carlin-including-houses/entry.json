@@ -1,0 +1,37 @@
+{
+  "id": "40546",
+  "title": "[8.50] Carlin [Including houses]",
+  "url": "https://otland.net/threads/8-50-carlin-including-houses.40546/",
+  "thread_url": "https://otland.net/threads/8-50-carlin-including-houses.40546/",
+  "version": "8.50",
+  "author": "Crewe",
+  "author_url": "https://otland.net/members/crewe.6349/",
+  "description": "Hello, I tracked the updated Carlin map from tibia and decided to give it out here. I noticed that one of these has already been released. However, this one is slightly different. This map contains the Carlin houses (I added them myself, it's possible that I missed one or two house(s)). 4 Guildhalls. 79 Houses. This Carlin map has the real tibia coords, which means if you run a real tibia map, all you have to do is to import this map including the houses and voíla, you're done. It also contains the spawns underneath Carlin. (Bugs, trolls, rotworm) ~- Attachments Carlin850.rar Carlin850.rar 283.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 398\n\t\t\t\t\t· VirusTotal \"Look at the stars. The great kings of the past are up there, watching over us.\" - Mufasa ~ F l y d e",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"Crewe · Jul 15, 2009 at 15:45\" data-lb-id=\"post-408921\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hello, I tracked the updated Carlin map from tibia and decided to give it out here. I noticed that one of these has already been released. However, this one is slightly different.<br/>\n<br/>\n<br/>\n<ul>\n<li data-xf-list-type=\"ul\">This map contains the Carlin houses (I added them myself, it's possible that I missed one or two house(s)).<br/>\n</li>\n<li data-xf-list-type=\"ul\"> 4 Guildhalls.</li>\n<li data-xf-list-type=\"ul\"> 79 Houses.<br/>\n</li>\n<li data-xf-list-type=\"ul\"> This Carlin map has the real tibia coords, which means if you run a real tibia map, all you have to do is to import this map including the houses and voíla, you're done.<br/>\n</li>\n<li data-xf-list-type=\"ul\"> It also contains the spawns underneath Carlin. (Bugs, trolls, rotworm)</li>\n</ul><br/>\n<br/>\n<br/>\n<b>~-</b></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-2542\"></a>\n<a class=\"file-preview\" href=\"/attachments/carlin850-rar.2542/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file-archive\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Carlin850.rar</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file-archive\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Carlin850.rar\">Carlin850.rar</span>\n<div class=\"file-meta\">\n\t\t\t\t\t283.7 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 398\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/bbfc76d7da6464db2358e8350739c237\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<aside class=\"message-signature\">\n<div class=\"bbWrapper\">\"Look at the stars. The great kings of the past are up there, watching over us.\"<br/>\n- Mufasa<br/>\n<br/>\n~<b><span style=\"color: Black\">F</span></b><span style=\"color: DimGray\"><b>l</b></span><span style=\"color: Gray\"><b>y</b></span><span style=\"color: Silver\"><b>d</b></span><span style=\"color: White\"><b>e</b></span></div>\n</aside>\n",
+  "tags": [
+    "8.5",
+    "attached"
+  ],
+  "created_at": "2009-07-15T15:45:26-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "other",
+  "slug": "40546-8-50-carlin-including-houses",
+  "folder": "",
+  "files": [
+    {
+      "name": "Carlin850.rar",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.50/40546-8-50-carlin-including-houses/assets/Carlin850.rar",
+      "bytes": 290482,
+      "sha256": "40832492b03ea4f8a2d1c04b32b4d663c376147036ed375819ab9394c9c61b02",
+      "source_url": "https://otland.net/attachments/carlin850-rar.2542/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 290482,
+  "archived_at": "2026-11-10T02:22:31+00:00"
+}

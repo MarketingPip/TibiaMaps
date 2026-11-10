@@ -1,0 +1,34 @@
+{
+  "id": "266390",
+  "title": "Nature Examples",
+  "url": "https://otland.net/threads/nature-examples.266390/",
+  "thread_url": "https://otland.net/threads/nature-examples.266390/",
+  "version": "Unknown",
+  "author": "xsaint",
+  "author_url": "https://otland.net/members/xsaint.235195/",
+  "description": "A few small nature examples to fill in gaps in maps, just import and copy paste them into certain parts of your map. I'll be posting more examples over the time. Examples below; ​ Attachments Examples.otbm Examples.otbm 11 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 151\n\t\t\t\t\t· VirusTotal Last edited: Sep 20, 2019",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"xsaint · Sep 20, 2019 at 16:04\" data-lb-id=\"post-2573684\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\"><div style=\"text-align: center\">A few small nature examples to fill in gaps in maps, just import and copy paste them into certain parts of your map. I'll be posting more examples over the time.<br/>\n<br/>\n<b>Examples below;</b><br/>\n<br/>\n<script class=\"js-extraPhrases\" type=\"application/json\">\n\t\t\t{\n\t\t\t\t\"lightbox_close\": \"Close\",\n\t\t\t\t\"lightbox_next\": \"Next\",\n\t\t\t\t\"lightbox_previous\": \"Previous\",\n\t\t\t\t\"lightbox_error\": \"The requested content cannot be loaded. Please try again later.\",\n\t\t\t\t\"lightbox_start_slideshow\": \"Start slideshow\",\n\t\t\t\t\"lightbox_stop_slideshow\": \"Stop slideshow\",\n\t\t\t\t\"lightbox_full_screen\": \"Full screen\",\n\t\t\t\t\"lightbox_thumbnails\": \"Thumbnails\",\n\t\t\t\t\"lightbox_download\": \"Download\",\n\t\t\t\t\"lightbox_share\": \"Share\",\n\t\t\t\t\"lightbox_zoom\": \"Zoom\",\n\t\t\t\t\"lightbox_new_window\": \"New window\",\n\t\t\t\t\"lightbox_toggle_sidebar\": \"Toggle sidebar\"\n\t\t\t}\n\t\t\t</script>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FD8TA90O.png&amp;hash=8391877691d5b60434eeb3f91d7a6d52\" data-type=\"image\" style=\"\" title=\"D8TA90O.png\">\n<img alt=\"D8TA90O.png\" class=\"bbImage\" data-url=\"https://i.imgur.com/D8TA90O.png\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FD8TA90O.png&amp;hash=8391877691d5b60434eeb3f91d7a6d52\" title=\"\" width=\"\"/>\n</div><br/>\n<br/>\n<div class=\"bbImageWrapper js-lbImage\" data-lb-caption-extra-html=\"\" data-lb-sidebar-href=\"\" data-single-image=\"1\" data-src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FxhogQa1.png&amp;hash=4baa5f44c5d4d02bca59a63e268ee281\" data-type=\"image\" style=\"\" title=\"xhogQa1.png\">\n<img alt=\"xhogQa1.png\" class=\"bbImage\" data-url=\"https://i.imgur.com/xhogQa1.png\" data-zoom-target=\"1\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=https%3A%2F%2Fi.imgur.com%2FxhogQa1.png&amp;hash=4baa5f44c5d4d02bca59a63e268ee281\" title=\"\" width=\"\"/>\n</div><br/>\n<br/>​</div></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-39305\"></a>\n<a class=\"file-preview\" href=\"/attachments/examples-otbm.39305/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Examples.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Examples.otbm\">Examples.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t11 KB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 151\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/59339a3ba47e3b13ad59382e59fab81b\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited: <time class=\"u-dt\" data-date=\"Sep 20, 2019\" data-short=\"Sep '19\" data-time=\"16:25\" data-timestamp=\"1569011115\" datetime=\"2019-09-20T16:25:15-0400\" dir=\"auto\" title=\"Sep 20, 2019 at 16:25\">Sep 20, 2019</time>\n</div>\n",
+  "tags": [],
+  "created_at": "2019-09-20T16:04:12-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "266390-nature-examples",
+  "folder": "",
+  "files": [
+    {
+      "name": "Examples.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/unknown/266390-nature-examples/assets/Examples.otbm",
+      "bytes": 11293,
+      "sha256": "7268bb308c92b60c7f7172f6c840a8f908f783761e83b9c58f49f08c2d361c82",
+      "source_url": "https://otland.net/attachments/examples-otbm.39305/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 11293,
+  "archived_at": "2026-11-10T02:21:13+00:00"
+}

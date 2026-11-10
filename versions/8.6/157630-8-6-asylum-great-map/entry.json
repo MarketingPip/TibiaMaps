@@ -1,0 +1,37 @@
+{
+  "id": "157630",
+  "title": "[8.6] Asylum great map",
+  "url": "https://otland.net/threads/8-6-asylum-great-map.157630/",
+  "thread_url": "https://otland.net/threads/8-6-asylum-great-map.157630/",
+  "version": "8.6",
+  "author": "xinnasylum",
+  "author_url": "https://otland.net/members/xinnasylum.157110/",
+  "description": "Hiho, i want to post very nice map. This map is Asylum. I know, that many people now this city Mini Map Special dedication for xinn Attachments Asylum.otbm Asylum.otbm 3.1 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 327\n\t\t\t\t\t· VirusTotal Last edited by a moderator: Feb 11, 2017",
+  "description_html": "\n<div class=\"message-userContent lbContainer js-lbContainer\" data-lb-caption-desc=\"xinnasylum · May 2, 2012 at 13:40\" data-lb-id=\"post-1517504\">\n<article class=\"message-body js-selectToQuote\">\n<div>\n<div class=\"bbWrapper\">Hiho, i want to post very nice map. This map is Asylum. I know, that many people now this city <img alt=\";)\" class=\"smilie smilie--emoji\" data-shortname=\";)\" data-smilie=\"2\" height=\"64\" loading=\"lazy\" src=\"https://cdn.jsdelivr.net/joypixels/assets/8.0/png/unicode/64/1f609.png\" title=\"Wink    ;)\" width=\"64\"/><br/>\n<br/>\nMini Map<br/>\n<br/>\n<a class=\"link link--external\" data-proxy-href=\"/proxy.php?link=http%3A%2F%2Fimageshack.us%2Fphoto%2Fmy-images%2F571%2Fasylum.png%2F&amp;hash=7185d943da8cfebb1618ded629fd0e65\" href=\"http://imageshack.us/photo/my-images/571/asylum.png/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><img class=\"bbImage\" data-url=\"http://img571.imageshack.us/img571/9546/asylum.png\" height=\"\" loading=\"lazy\" src=\"/proxy.php?image=http%3A%2F%2Fimg571.imageshack.us%2Fimg571%2F9546%2Fasylum.png&amp;hash=858645389c56563163d2009da01b7dba\" style=\"\" width=\"\"/></a><br/>\n<br/>\nSpecial dedication for <b>xinn</b></div>\n</div>\n<div class=\"js-selectToQuoteEnd\"> </div>\n</article>\n<section class=\"message-attachments\">\n<h4 class=\"block-textHeader\">Attachments</h4>\n<ul class=\"attachmentList\">\n<li class=\"file file--linked\">\n<a class=\"u-anchorTarget\" id=\"attachment-28844\"></a>\n<a class=\"file-preview\" href=\"/attachments/asylum-otbm.28844/\" target=\"_blank\">\n<span class=\"file-typeIcon\">\n<i class=\"fa--xf far fa-file\"><svg role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Asylum.otbm</title><use href=\"/data/local/icons/regular.svg?v=1788803896#file\"></use></svg></i>\n</span>\n</a>\n<div class=\"file-content\">\n<div class=\"file-info\" style=\"z-index: 100\">\n<span class=\"file-name\" title=\"Asylum.otbm\">Asylum.otbm</span>\n<div class=\"file-meta\">\n\t\t\t\t\t3.1 MB\n\t\t\t\t\t\n\t\t\t\t\t· Views: 327\n\t\t\t\t\t· <a href=\"https://www.virustotal.com/gui/search/2b167933a7b2747c8fd83285e8648bcc\" target=\"_blank\">VirusTotal</a>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</section>\n</div>\n<div class=\"message-lastEdit\">\n\t\t\t\n\t\t\t\tLast edited by a moderator: <time class=\"u-dt\" data-date=\"Feb 11, 2017\" data-short=\"Feb '17\" data-time=\"21:18\" data-timestamp=\"1486865880\" datetime=\"2017-02-11T21:18:00-0500\" dir=\"auto\" title=\"Feb 11, 2017 at 21:18\">Feb 11, 2017</time>\n</div>\n",
+  "tags": [
+    "8.6",
+    "attached"
+  ],
+  "created_at": "2012-05-02T13:40:51-0400",
+  "forum": "Maps",
+  "forum_slug": "maps.50",
+  "kind": "map",
+  "slug": "157630-8-6-asylum-great-map",
+  "folder": "",
+  "files": [
+    {
+      "name": "Asylum.otbm",
+      "path": "/home/hatch/workspace/tibiamaps/run4/archive/versions/8.6/157630-8-6-asylum-great-map/assets/Asylum.otbm",
+      "bytes": 3210285,
+      "sha256": "a34f8ed9280190d35b96f842d6043ae736578f71564dfaf9cda023f3fc8cf942",
+      "source_url": "https://otland.net/attachments/asylum-otbm.28844/",
+      "host": "otland.net",
+      "kind": "attachment",
+      "backend": "",
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "failed": [],
+  "bytes": 3210285,
+  "archived_at": "2026-11-10T02:22:20+00:00"
+}
