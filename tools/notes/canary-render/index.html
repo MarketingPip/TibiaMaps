@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Canary map — floor 7 (entry 290897, 14.12)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #000; }
+  #map { width: 100%; height: calc(100% - 42px); background: #000; }
+  #bar { height: 42px; line-height: 42px; background: #111; color: #ddd;
+         font: 14px/42px sans-serif; padding: 0 12px; }
+  #bar span { color: #888; margin-left: 16px; }
+</style>
+</head>
+<body>
+<div id="bar">Canary — OTLand thread 290897, Tibia 14.12, floor 7, rendered by bake.py
+  <span>58,577 tiles (256&times;256) &middot; inhabited region X 31032&ndash;34111, Y 30752&ndash;33775 &middot; 195 item ids unrendered (0.054% of placements)</span>
+</div>
+<div id="map"></div>
+<script src="leaflet/leaflet.js"></script>
+<script>
+// Tile files are named <chunkX>_<chunkY>_<floor>.png where chunk = map-coord/8.
+// Floor 7 spans chunkX 3985-4251, chunkY 3872-4128 -> 68352x65792 px.
+// CRS.Simple: 1 map unit = 1 px at zoom 0; lat = y (0 at south), lng = x.
+var W = 68352, H = 65792, X0 = 3985, Y0 = 3872, ROWS = 257;
+var floor = 7;
+
+var map = L.map('map', {
+  crs: L.CRS.Simple,
+  minZoom: 0, maxZoom: 0,
+  zoomControl: false,
+  attributionControl: false
+});
+var bounds = [[0, 0], [H, W]];
+map.fitBounds(bounds);
+map.setMaxBounds(bounds);
+
+var layer = L.tileLayer('', { tileSize: 256, noWrap: true, bounds: bounds });
+// NOTE: getTileUrl is a prototype method; passing it in options does NOT
+// override it — it must be assigned on the layer instance.
+layer.getTileUrl = function (coords) {
+  // CRS.Simple flips the y axis, so at zoom 0 Leaflet tile rows are
+  // NEGATIVE: ty -257..-1 for our 257-row map (top row ty=-257 = chunkY 3872).
+  // tx is 0..266 (left to right).
+  return 'tiles/' + (coords.x + X0) + '_' + (coords.y + ROWS + Y0) + '_' + floor + '.png';
+};
+map.addLayer(layer);
+</script>
+</body>
+</html>

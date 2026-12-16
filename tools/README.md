@@ -14,3 +14,9 @@ Source that produced this archive, kept with the maps so the collection is repro
 Not included: session cookies / login helpers, collector archive output and state
 (superseded by the catalog in this repo), `node_modules`, and caches — all
 regenerable or private. Test fixtures have token values redacted.
+
+Preview rendering v2 (`scripts/make_previews_v2.py` + `scripts/otbm_minimap.c` +
+`scripts/minimap_fallback.json`) renders every floor of every map as a proper
+minimap PNG (water-filled void, dominant-color downsampling); the site modal
+switches floors. `notes/canary-render/` holds the Leaflet tile-bake experiment
+for flagship maps.
