@@ -1,0 +1,196 @@
+diff --git a/src/client/animator.h b/src/client/animator.h
+index f7f6eac..162e47d 100644
+--- a/src/client/animator.h
++++ b/src/client/animator.h
+@@ -29,6 +29,19 @@
+ #include <appearances.pb.h>
+ 
+ using namespace otclient::protobuf;
++#else
++// Minimal fallback for the animation loop type when protobuf is disabled.
++// Values mirror appearances::ANIMATION_LOOP_TYPE in src/protobuf/appearances.proto.
++// The .dat path never sets m_loopType (it stays COUNTED); only the protobuf
++// appearances path does, and that path is compiled out here.
++namespace appearances {
++enum ANIMATION_LOOP_TYPE : int
++{
++    ANIMATION_LOOP_TYPE_PINGPONG = -1,
++    ANIMATION_LOOP_TYPE_INFINITE = 0,
++    ANIMATION_LOOP_TYPE_COUNTED = 1,
++};
++}
+ #endif
+ 
+ enum AnimationPhase : int16_t
+diff --git a/src/client/const.h b/src/client/const.h
+index 0f4ed75..c7b07c5 100644
+--- a/src/client/const.h
++++ b/src/client/const.h
+@@ -1228,6 +1228,9 @@ enum ThingAttr : uint8_t
+ 
+     // additional
+     ThingAttrOpacity = 100,
++    // Modern .dat wire attribute (13.x+): 1-byte payload, meaning not yet
++    // known (payload is 0 on the one thing carrying it in the Olympic .dat).
++    ThingAttrWire150 = 150,
+ 
+     ThingAttrDefaultAction = 251,
+ 
+@@ -1293,6 +1296,8 @@ enum ThingFlagAttr :uint64_t
+     ThingFlagAttrSkillWheelGem = static_cast<uint64_t>(1) << 50,
+     ThingFlagAttrProficiency = static_cast<uint64_t>(1) << 51,
+     ThingFlagAttrImbueable = static_cast<uint64_t>(1) << 52,
++    ThingFlagAttrOpacity = static_cast<uint64_t>(1) << 53,
++    ThingFlagAttrWire150 = static_cast<uint64_t>(1) << 54,
+ };
+ 
+ enum STACK_PRIORITY : uint8_t
+diff --git a/src/client/mapio.cpp b/src/client/mapio.cpp
+index afe6db4..ba98daf 100644
+--- a/src/client/mapio.cpp
++++ b/src/client/mapio.cpp
+@@ -23,9 +23,13 @@
+ #ifdef FRAMEWORK_EDITOR
+ 
+ #include "game.h"
++#include "gameconfig.h"
+ #include "map.h"
+ #include "tile.h"
+ 
++#include "item.h"
++#include "thingtypemanager.h"
++
+ #include <framework/core/application.h>
+ #include <framework/core/binarytree.h>
+ #include <framework/core/eventdispatcher.h>
+diff --git a/src/client/thingtype.cpp b/src/client/thingtype.cpp
+index 30e67d5..5b26861 100644
+--- a/src/client/thingtype.cpp
++++ b/src/client/thingtype.cpp
+@@ -511,6 +511,9 @@ void ThingType::unserialize(const uint16_t clientId, const ThingCategory categor
+             /* In 10.10+ all attributes from 16 and up were
+              * incremented by 1 to make space for 16 as
+              * "No Movement Animation" flag.
++             * The shift only covers the classic range: wire attributes
++             * >= 100 are modern extended attributes (e.g. opacity)
++             * and map to themselves.
+              */
+             if (attr == 16)
+                 attr = ThingAttrNoMoveAnimation;
+@@ -518,7 +521,7 @@ void ThingType::unserialize(const uint16_t clientId, const ThingCategory categor
+                 attr = ThingAttrUsable;
+             } else if (attr == 35) { // Default Action
+                 attr = ThingAttrDefaultAction;
+-            } else if (attr > 16)
++            } else if (attr > 16 && attr < 100)
+                 attr -= 1;
+         } else if (g_game.getClientVersion() >= 860) {
+             /* Default attribute values follow
+@@ -623,6 +626,10 @@ void ThingType::unserialize(const uint16_t clientId, const ThingCategory categor
+             case ThingAttrCloth: m_clothSlot = fin->getU16(); break;
+             case ThingAttrLensHelp: m_lensHelp = fin->getU16(); break;
+             case ThingAttrDefaultAction: m_defaultAction = static_cast<PLAYER_ACTION>(fin->getU16()); break;
++            // Modern .dat wire attributes (13.x+): 1-byte payload each.
++            // Stored raw; they do not affect rendering.
++            case ThingAttrOpacity: m_opacityByte = fin->getU8(); break;
++            case ThingAttrWire150: m_wire150 = fin->getU8(); break;
+         }
+     }
+ 
+@@ -1129,6 +1136,8 @@ ThingFlagAttr ThingType::thingAttrToThingFlagAttr(const ThingAttr attr) {
+         case ThingAttrTopEffect: return ThingFlagAttrTopEffect;
+         case ThingAttrMarket: return ThingFlagAttrMarket;
+         case ThingAttrDecoKit: return ThingFlagAttrDecoKit;
++        case ThingAttrOpacity: return ThingFlagAttrOpacity;
++        case ThingAttrWire150: return ThingFlagAttrWire150;
+         default: break;
+     }
+ 
+diff --git a/src/client/thingtype.h b/src/client/thingtype.h
+index f5b29ae..0db2d2a 100644
+--- a/src/client/thingtype.h
++++ b/src/client/thingtype.h
+@@ -193,6 +193,8 @@ public:
+ 
+     // additional
+     float getOpacity() { return m_opacity; }
++    uint8_t getOpacityByte() { return m_opacityByte; }
++    uint8_t getWire150() { return m_wire150; }
+     void setPathable(bool var);
+     int getExactHeight();
+     const TexturePtr& getTexture(int animationPhase);
+@@ -267,6 +269,11 @@ private:
+ 
+     float m_opacity{ 1.f };
+ 
++    // Raw payloads of the modern .dat wire attributes (1 byte each).
++    // Stored raw; they do not affect rendering.
++    uint8_t m_opacityByte{ 0 };
++    uint8_t m_wire150{ 0 };
++
+     std::string m_customImage;
+ 
+     std::vector<uint32_t> m_spritesIndex;
+diff --git a/src/tools/datdump.cpp b/src/tools/datdump.cpp
+index 91f4324..edc74f5 100644
+--- a/src/tools/datdump.cpp
++++ b/src/tools/datdump.cpp
+@@ -23,6 +23,7 @@
+ #include "tools/datdump.h"
+ 
+ #include "client/game.h"
++#include "client/gameconfig.h"
+ #include "client/thingtype.h"
+ #include "client/thingtypemanager.h"
+ #include "framework/luaengine/luainterface.h"
+@@ -88,6 +89,7 @@ namespace datdump {
+                 { "z", type->getNumPatternZ() },
+             };
+             entry["animationPhases"] = type->getAnimationPhases();
++            entry["spriteIndices"] = type->getSprites();
+             entry["displacement"] = type->hasDisplacement()
+                 ? json{ { "x", type->getDisplacementX() }, { "y", type->getDisplacementY() } }
+             : json("none");
+@@ -150,6 +152,11 @@ namespace datdump {
+                 setFlag("topEffect", ThingAttrTopEffect, type->isTopEffect());
+                 setFlag("defaultAction", ThingAttrDefaultAction, type->hasAction());
+                 setFlag("decoKit", ThingAttrDecoKit, type->isDecoKit());
++                // Modern .dat wire attributes (1-byte payload each).
++                setFlag("opacity", ThingAttrOpacity, type->hasAttr(ThingAttrOpacity));
++                setFlag("wire150", ThingAttrWire150, type->hasAttr(ThingAttrWire150));
++                entry["opacityByte"] = type->hasAttr(ThingAttrOpacity) ? json(type->getOpacityByte()) : json("none");
++                entry["wire150"] = type->hasAttr(ThingAttrWire150) ? json(type->getWire150()) : json("none");
+             }
+ 
+             return entry;
+@@ -201,6 +208,11 @@ namespace datdump {
+ 
+         g_lua.init();
+         g_things.init();
++        // The dump runs before the Lua client config loads, so the last
++        // supported version is still the 740 fallback and setClientVersion
++        // would reject any modern version. Mirror the client startup value
++        // (modules/gamelib/game.lua sets it to the last supported client).
++        g_gameConfig.setLastSupportedVersion(1525);
+         if (request.clientVersion > 0)
+             g_game.setClientVersion(static_cast<uint16_t>(request.clientVersion));
+ 
+diff --git a/vcpkg.json b/vcpkg.json
+index ffef334..5dc5859 100644
+--- a/vcpkg.json
++++ b/vcpkg.json
+@@ -23,7 +23,6 @@
+     "openssl",
+     "parallel-hashmap",
+     "physfs",
+-    "protobuf",
+     "pugixml",
+     "stduuid",
+     "stb",
+@@ -69,4 +68,4 @@
+     }
+   },
+   "builtin-baseline": "9eec002df1cd109f8f104cd966a763daf9751489"
+-}
++}
+\ No newline at end of file
