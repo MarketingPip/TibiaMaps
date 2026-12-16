@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# scratch space for in-flight downloads + partial files
+archive/incoming/
+archive/.trash/
+*.part
+*.crdownload
+
+# browser profile (holds session cookies — never commit)
+.chrome-profile/
+archive/.state/cookies.txt
+
+# ops logs
+*.log
+coverage/
+
+# big binaries in the demo archive stay out of git; the catalog + ledger are committed
+archive/versions/*/*/assets/*
+archive/versions/*/*/bundle.zip
+!archive/versions/*/*/assets/.keep

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Detail modal preview: pan/zoom stage */
+.preview-stage {
+  touch-action: none;
+  cursor: grab;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.06) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.preview-stage:active {
+  cursor: grabbing;
+}
+.preview-stage img {
+  image-rendering: pixelated;
+  max-width: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Thin scrollbars for the modal */
+.modal-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.modal-scroll::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 0.15);
+  border-radius: 999px;
+}
+
+/* Card preview: keep map aspect, crop overflow */
+.card-preview {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  image-rendering: auto;
+}
+
+mark {
+  background: rgb(251 191 36 / 0.35);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}

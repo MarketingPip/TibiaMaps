@@ -1,0 +1,18 @@
+# core
+httpx>=0.27
+beautifulsoup4>=4.12
+lxml>=5.0
+cryptography>=42          # Mega AES-CTR decryption
+
+# browser tier (Cloudflare / JS gates)
+pydoll-python>=2.10
+
+# downloader libraries (each optional — the tool degrades gracefully without them)
+yt-dlp>=2024.1            # mediafire, pixeldrain, 1fichier, dropbox, archive.org, …
+gdown>=5.1                # Google Drive files + folders
+mega.py>=1.0.8            # optional Mega backend (does not import on py3.12+)
+cloudscraper>=1.2         # last-resort HTML fetch
+
+# tests
+pytest>=8
+pyyaml>=6

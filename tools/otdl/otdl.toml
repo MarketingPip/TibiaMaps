@@ -1,0 +1,49 @@
+# otdl config — used by `python -m otdl.cli --config otdl.toml` and by CI.
+# Precedence: CLI flag > env var > this file > defaults.
+
+[archive]
+dir        = "archive"
+bundle     = true          # write <entry>/bundle.zip (single zip per entry)
+group_by   = "version"     # version | forum | flat
+
+[downloads]
+workers       = 6
+retries       = 1
+max_size_mb   = 0          # 0 = no cap
+retry_failed  = true       # retry failed/blocked links on the next run
+force         = false      # ignore the ledger and re-check everything
+
+[crawl]
+max_pages       = 2
+max_threads     = 0        # 0 = all threads on those pages
+max_links       = 0
+require_version = false    # only threads with a [x.y] version
+include_quotes  = false
+kinds           = []       # e.g. ["mega", "mediafire", "github", "attachment", "direct", "ytdlp"]
+
+[browser]
+enabled       = true       # pydoll/Chromium tier for Cloudflare/JS gates
+headless      = true
+user_data_dir = ""         # persistent profile keeps cf_clearance
+chrome        = ""         # explicit chromium binary
+
+[libraries]
+prefer = true              # use yt-dlp / gdown / mega.py when installed
+
+# --- what to collect -------------------------------------------------------
+[[sources]]
+url       = "https://otland.net/forums/maps.50/"
+max_pages = 2
+
+[[sources]]
+url       = "https://otland.net/forums/data-packs.464/"
+max_pages = 2
+
+[[sources]]
+url       = "https://otland.net/forums/distributions.18/"
+max_pages = 2
+label     = "distros"
+
+[[sources]]
+url       = "https://otland.net/forums/otclient.494/"
+max_pages = 1

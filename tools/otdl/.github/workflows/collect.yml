@@ -1,0 +1,174 @@
+name: collect
+
+# Resumable archive runs. The download ledger (archive/.state/ledger.jsonl) is the
+# source of truth: every run skips links it already handled, and a killed run's
+# claims go stale and are retried automatically.
+
+on:
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Space separated forum URLs (empty = config file)"
+        required: false
+        default: ""
+      max_pages:
+        description: "Pages per forum (0 = config)"
+        required: false
+        default: "0"
+      max_threads:
+        description: "Threads per forum (0 = config)"
+        required: false
+        default: "0"
+      dry_run:
+        description: "List links only, download nothing"
+        type: boolean
+        default: false
+      force:
+        description: "Re-check links already in the ledger"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+  push:
+    branches: [main]
+    paths:
+      - "otdl.toml"
+      - ".github/workflows/collect.yml"
+
+# Never let two runs fight over the same ledger/archive.
+concurrency:
+  group: otdl-collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: read
+
+env:
+  PYTHONUNBUFFERED: "1"
+  OTDL_WORKERS: "6"
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          # GitHub's ubuntu images ship Google Chrome; only install a browser if
+          # it is really missing (the pydoll tier needs one, nothing else does).
+          if [ -z "$(command -v google-chrome || command -v chromium)" ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq chromium || echo "no chromium: HTTP-only mode"
+          fi
+          python -m otdl.cli --selftest
+
+      - name: Restore ledger + archive from previous runs
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            archive/.state
+            archive/versions
+            archive/forums
+            archive/CATALOG.md
+            archive/catalog.json
+          key: otdl-archive-${{ github.run_id }}
+          restore-keys: |
+            otdl-archive-
+
+      - name: Restore site session (optional)
+        if: ${{ env.OTLAND_COOKIES != '' }}
+        env:
+          OTLAND_COOKIES: ${{ secrets.OTLAND_COOKIES }}
+        run: |
+          mkdir -p archive/.state
+          printf '%s' "$OTLAND_COOKIES" > archive/.state/cookies.txt
+
+      - name: Collect
+        env:
+          OTLAND_COOKIES: ${{ secrets.OTLAND_COOKIES }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=""
+          [ -n "${{ github.event.inputs.sources }}" ] && ARGS="$(echo '${{ github.event.inputs.sources }}' | tr ' ' '\n' | paste -sd' ' -)"
+          [ "${{ github.event.inputs.max_pages }}" != "0" ] && ARGS="$ARGS --max-pages ${{ github.event.inputs.max_pages }}"
+          [ "${{ github.event.inputs.max_threads }}" != "0" ] && ARGS="$ARGS --max-threads ${{ github.event.inputs.max_threads }}"
+          [ "${{ github.event.inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          [ "${{ github.event.inputs.force }}" = "true" ] && ARGS="$ARGS --force"
+          [ -n "$OTLAND_COOKIES" ] && ARGS="$ARGS --cookies-file archive/.state/cookies.txt"
+          # 330 min budget keeps the job under the 350 min timeout: the runner
+          # stops cleanly, writes the ledger, and the next run continues.
+          python -m otdl.cli --config otdl.toml --max-runtime 330 $ARGS
+        continue-on-error: false
+
+      - name: Verify archive integrity
+        if: always()
+        run: python -m otdl.cli --verify -o archive || true
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## otdl run"
+            echo ""
+            [ -f archive/CATALOG.md ] && head -n 12 archive/CATALOG.md
+            echo ""
+            if [ -f archive/.state/ledger.json ]; then
+              python - <<'PY'
+          import json
+          d = json.load(open("archive/.state/ledger.json"))
+          print("| state | links |")
+          print("|---|---|")
+          for k, v in sorted(d["counts"].items()):
+              print(f"| {k} | {v} |")
+          PY
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save ledger + archive
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            archive/.state
+            archive/versions
+            archive/forums
+            archive/CATALOG.md
+            archive/catalog.json
+          key: otdl-archive-${{ github.run_id }}
+
+      - name: Upload catalog + files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: otdl-archive-${{ github.run_number }}
+          path: |
+            archive/CATALOG.md
+            archive/catalog.json
+            archive/versions
+            archive/forums
+            archive/.state/ledger.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Commit catalog (optional)
+        if: ${{ github.event_name != 'workflow_dispatch' }}
+        run: |
+          git config user.name  "otdl-bot"
+          git config user.email "otdl-bot@users.noreply.github.com"
+          git add archive/CATALOG.md archive/catalog.json archive/versions archive/forums \
+                  archive/.state/ledger.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "archive: catalog update $(date -u +%F)"
+          git push || true
